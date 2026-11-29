@@ -36,7 +36,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 - [OpenClaw GitHub](https://github.com/openclaw/openclaw)
 
 # Trivy Scan Report
-**Date:** 2026-11-28 15:57:43.193204416 +0000 UTC m=+6.092558821
+**Date:** 2026-11-29 16:00:13.018298596 +0000 UTC m=+12.517220829
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
