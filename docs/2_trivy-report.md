@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-11-29 16:00:13.018298596 +0000 UTC m=+12.517220829
+**Date:** 2026-11-30 19:57:02.772432393 +0000 UTC m=+6.425598116
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -215,10 +215,10 @@
 | [CVE-2026-111755](https://avd.aquasec.com/nvd/cve-2026-111755) | 🟠 **HIGH** | `follow-redirects` | 1.16.1 | follow-redirects: follow-redirects: Information disclosure via improper regular expression escaping in sensitive header filtering |
 | [CVE-2026-111756](https://avd.aquasec.com/nvd/cve-2026-111756) | 🟠 **HIGH** | `follow-redirects` | 1.16.1 | follow-redirects: follow-redirects: Information disclosure via array-formatted headers during cross-origin redirects |
 | [CVE-2026-116689](https://avd.aquasec.com/nvd/cve-2026-116689) | 🟠 **HIGH** | `follow-redirects` | 1.16.2 | follow-redirects: follow-redirects: Information disclosure via cross-origin redirects |
-| [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
-| [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
-| [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
-| [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
+| [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2, 13.0.7 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
+| [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2, 13.0.7 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
+| [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2, 13.0.7 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
+| [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2, 13.0.7 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
 | [CVE-2026-111757](https://avd.aquasec.com/nvd/cve-2026-111757) | 🟡 **MEDIUM** | `hono` | 4.13.11 | hono: hono: Information disclosure via malformed percent-encoded paths in serveStatic |
 | [CVE-2026-126355](https://avd.aquasec.com/nvd/cve-2026-126355) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: hono: Cross-Site Request Forgery protection bypass via hyperlink auditing ping requests |
 | [CVE-2026-126356](https://avd.aquasec.com/nvd/cve-2026-126356) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: Hono: Form validation bypass via crafted Content-Type header |
