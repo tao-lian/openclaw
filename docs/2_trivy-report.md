@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-02 03:58:32.182403374 +0000 UTC m=+62.259535231
+**Date:** 2026-12-03 08:40:40.783929495 +0000 UTC m=+8.277938186
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -130,8 +130,6 @@
 | [CVE-2026-11850](https://avd.aquasec.com/nvd/cve-2026-11850) | 🟡 **MEDIUM** | `libkrb5support0` | 1.21.3-5+deb13u2 | krb5: krb5: integer underflow in berval2tl_data() leads to heap out-of-bounds read |
 | [CVE-2026-58055](https://avd.aquasec.com/nvd/cve-2026-58055) | 🟡 **MEDIUM** | `libnghttp2-14` | 1.64.0-1.1+deb13u2 | nghttp2: nghttp2: HTTP Request/Response Smuggling and Response-Queue Poisoning via ambiguous HTTP/1.1 Upgrade requests |
 | [CVE-2026-124851](https://avd.aquasec.com/nvd/cve-2026-124851) | 🟠 **HIGH** | `libzstd1` | 1.5.7+dfsg-1+deb13u1 | zstd: Zstandard Information Disclosure via Uninitialized Buffer |
-| [CVE-2026-135901](https://avd.aquasec.com/nvd/cve-2026-135901) | 🟡 **MEDIUM** | `login.defs` | 1:4.17.4-2+deb13u1 | [shadow: Security fix for newgidmap] |
-| [CVE-2026-135901](https://avd.aquasec.com/nvd/cve-2026-135901) | 🟡 **MEDIUM** | `passwd` | 1:4.17.4-2+deb13u1 | [shadow: Security fix for newgidmap] |
 | [CVE-2026-96512](https://avd.aquasec.com/nvd/cve-2026-96512) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u5 | sudo: sudo: TZ environment variable allows bypass of NOTBEFORE/NOTAFTER time-based authorization |
 | [CVE-2026-85091](https://avd.aquasec.com/nvd/cve-2026-85091) | 🟠 **HIGH** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution |
 | [CVE-2026-27171](https://avd.aquasec.com/nvd/cve-2026-27171) | 🟡 **MEDIUM** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Denial of Service via infinite loop in CRC32 combine functions |
@@ -195,8 +193,8 @@
 | [CVE-2026-102276](https://avd.aquasec.com/nvd/cve-2026-102276) | 🟠 **HIGH** | `brace-expansion` | 5.0.10, 3.0.7, 2.1.5, 1.1.19 | brace-expansion: brace-expansion: Denial of Service via stack exhaustion from crafted brace patterns |
 | [CVE-2026-102278](https://avd.aquasec.com/nvd/cve-2026-102278) | 🟠 **HIGH** | `brace-expansion` | 5.0.11, 3.0.8, 2.1.6, 1.1.20 | brace-expansion: brace-expansion: Denial of Service via uncontrolled recursion in nested brace patterns |
 | [CVE-2026-102277](https://avd.aquasec.com/nvd/cve-2026-102277) | 🟡 **MEDIUM** | `brace-expansion` | 5.0.12, 3.0.9, 2.1.7, 1.1.21 | brace-expansion: brace-expansion: Denial of Service via crafted brace patterns |
-| [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199) | 🔴 **CRITICAL** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Command injection on Windows when spawning batch files |
-| [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199) | 🔴 **CRITICAL** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Command injection on Windows when spawning batch files |
+| [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199) | 🔴 **CRITICAL** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: cross-spawn: Command injection on Windows when spawning batch files |
+| [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199) | 🔴 **CRITICAL** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: cross-spawn: Command injection on Windows when spawning batch files |
 | [CVE-2026-102673](https://avd.aquasec.com/nvd/cve-2026-102673) | 🟠 **HIGH** | `electron` | 41.10.4, 42.5.2, 43.0.0 | electron: Electron: Sandbox bypass via popups opened from sandboxed iframes |
 | [CVE-2026-102674](https://avd.aquasec.com/nvd/cve-2026-102674) | 🟠 **HIGH** | `electron` | 41.10.6, 42.9.2, 43.4.1, 44.0.0-beta.5 | electron: Electron: Sandbox bypass via popup window creation |
 | [CVE-2026-102675](https://avd.aquasec.com/nvd/cve-2026-102675) | 🟠 **HIGH** | `electron` | 41.10.6, 42.9.2, 43.4.1, 44.0.0-beta.5 | electron: Electron: Cross-origin information disclosure via improper CORS enforcement in custom protocol handlers |
@@ -216,7 +214,7 @@
 | [CVE-2026-86472](https://avd.aquasec.com/nvd/cve-2026-86472) | 🟡 **MEDIUM** | `fast-uri` | 2.4.7, 3.1.8, 4.1.5 | fast-uri: fast-uri: Security bypass due to inconsistent host case normalization |
 | [CVE-2026-110180](https://avd.aquasec.com/nvd/cve-2026-110180) | 🟡 **MEDIUM** | `fast-uri` | 2.4.8, 3.1.9, 4.2.3 | fast-uri: fast-uri: Security policy bypass via improper host canonicalization |
 | [CVE-2026-110306](https://avd.aquasec.com/nvd/cve-2026-110306) | 🟡 **MEDIUM** | `fast-uri` | 2.4.8, 3.1.9, 4.2.3 | fast-uri: fast-uri: Cross-Site Scripting via improper URI scheme decoding |
-| [CVE-2026-141469](https://avd.aquasec.com/nvd/cve-2026-141469) | 🟡 **MEDIUM** | `fast-xml-parser` | 5.12.1 | fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options |
+| [CVE-2026-141469](https://avd.aquasec.com/nvd/cve-2026-141469) | 🟡 **MEDIUM** | `fast-xml-parser` | 5.12.1 | fast-xml-parser allows users to process XML from JS object without C/C ... |
 | [CVE-2026-111755](https://avd.aquasec.com/nvd/cve-2026-111755) | 🟠 **HIGH** | `follow-redirects` | 1.16.1 | follow-redirects: follow-redirects: Information disclosure via improper regular expression escaping in sensitive header filtering |
 | [CVE-2026-111756](https://avd.aquasec.com/nvd/cve-2026-111756) | 🟠 **HIGH** | `follow-redirects` | 1.16.1 | follow-redirects: follow-redirects: Information disclosure via array-formatted headers during cross-origin redirects |
 | [CVE-2026-116689](https://avd.aquasec.com/nvd/cve-2026-116689) | 🟠 **HIGH** | `follow-redirects` | 1.16.2 | follow-redirects: follow-redirects: Information disclosure via cross-origin redirects |
@@ -256,17 +254,17 @@
 | [CVE-2026-84375](https://avd.aquasec.com/nvd/cve-2026-84375) | 🟠 **HIGH** | `js-yaml` | 4.3.2, 3.15.2 | js-yaml: js-yaml: Denial of Service vulnerability in YAML parsing |
 | [CVE-2026-111758](https://avd.aquasec.com/nvd/cve-2026-111758) | 🟠 **HIGH** | `markdown-it` | 14.3.3, 15.0.3 | markdown-it: markdown-it: Denial of Service via unclosed link reference definitions |
 | [CVE-2026-118764](https://avd.aquasec.com/nvd/cve-2026-118764) | 🟡 **MEDIUM** | `minimatch` | 11.0.1 | minimatch: minimatch: Denial of Service via crafted glob pattern expansion |
-| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch: minimatch.escape() output matches more or less than the literal input |
+| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch is a minimal matching utility for converting glob expression ... |
 | [CVE-2026-118764](https://avd.aquasec.com/nvd/cve-2026-118764) | 🟡 **MEDIUM** | `minimatch` | 11.0.1 | minimatch: minimatch: Denial of Service via crafted glob pattern expansion |
 | [CVE-2026-118764](https://avd.aquasec.com/nvd/cve-2026-118764) | 🟡 **MEDIUM** | `minimatch` | 11.0.1 | minimatch: minimatch: Denial of Service via crafted glob pattern expansion |
 | [CVE-2026-118764](https://avd.aquasec.com/nvd/cve-2026-118764) | 🟡 **MEDIUM** | `minimatch` | 11.0.1 | minimatch: minimatch: Denial of Service via crafted glob pattern expansion |
-| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch: minimatch.escape() output matches more or less than the literal input |
-| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch: minimatch.escape() output matches more or less than the literal input |
-| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch: minimatch.escape() output matches more or less than the literal input |
+| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch is a minimal matching utility for converting glob expression ... |
+| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch is a minimal matching utility for converting glob expression ... |
+| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch is a minimal matching utility for converting glob expression ... |
 | [CVE-2026-118764](https://avd.aquasec.com/nvd/cve-2026-118764) | 🟡 **MEDIUM** | `minimatch` | 11.0.1 | minimatch: minimatch: Denial of Service via crafted glob pattern expansion |
-| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch: minimatch.escape() output matches more or less than the literal input |
+| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch is a minimal matching utility for converting glob expression ... |
 | [CVE-2026-118764](https://avd.aquasec.com/nvd/cve-2026-118764) | 🟡 **MEDIUM** | `minimatch` | 11.0.1 | minimatch: minimatch: Denial of Service via crafted glob pattern expansion |
-| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch: minimatch.escape() output matches more or less than the literal input |
+| [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch is a minimal matching utility for converting glob expression ... |
 | [CVE-2026-107387](https://avd.aquasec.com/nvd/cve-2026-107387) | 🟡 **MEDIUM** | `music-metadata` | 11.16.0 | music-metadata: Uncontrolled memory allocation in APEv2 parser |
 | [CVE-2026-107388](https://avd.aquasec.com/nvd/cve-2026-107388) | 🟡 **MEDIUM** | `music-metadata` | 11.16.0 | music-metadata: ID3v2 tag size not validated before allocation, causing memory exhaustion DoS |
 | [CVE-2026-107389](https://avd.aquasec.com/nvd/cve-2026-107389) | 🟡 **MEDIUM** | `music-metadata` | 11.16.0 | music-metadata: EBML parser trusts element lengths, allowing memory exhaustion or process abort |
@@ -281,10 +279,99 @@
 | [CVE-2026-110816](https://avd.aquasec.com/nvd/cve-2026-110816) | 🟡 **MEDIUM** | `qs` | 6.16.1 | qs: qs: Denial of Service via unhandled exception during array serialization |
 | [CVE-2026-116795](https://avd.aquasec.com/nvd/cve-2026-116795) | 🟠 **HIGH** | `re2js` | 2.8.7 | re2js: re2js: Denial of service via repeated regular expression matching with lookbehinds |
 | [GHSA-r4xh-jqrq-34v2](https://github.com/advisories/GHSA-r4xh-jqrq-34v2) | 🟡 **MEDIUM** | `smol-toml` | 1.9.0 | smol-toml: Quadratic-time parse() from parseKey rescanning to end of document on each key line |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140234](https://avd.aquasec.com/nvd/cve-2026-140234) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140235](https://avd.aquasec.com/nvd/cve-2026-140235) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ... |
+| [CVE-2026-140236](https://avd.aquasec.com/nvd/cve-2026-140236) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140238](https://avd.aquasec.com/nvd/cve-2026-140238) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140239](https://avd.aquasec.com/nvd/cve-2026-140239) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140240](https://avd.aquasec.com/nvd/cve-2026-140240) | 🟠 **HIGH** | `tar` | 8.0.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140246](https://avd.aquasec.com/nvd/cve-2026-140246) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140247](https://avd.aquasec.com/nvd/cve-2026-140247) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
 | [CVE-2026-73566](https://avd.aquasec.com/nvd/cve-2026-73566) | 🟠 **HIGH** | `tar` | 7.5.21 | tar: node-tar: Denial of Service via crafted long-path tar archive |
-| [CVE-2026-140252](https://avd.aquasec.com/nvd/cve-2026-140252) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) |
-| [CVE-2026-140252](https://avd.aquasec.com/nvd/cve-2026-140252) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) |
-| [CVE-2026-140252](https://avd.aquasec.com/nvd/cve-2026-140252) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) |
+| [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140234](https://avd.aquasec.com/nvd/cve-2026-140234) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140235](https://avd.aquasec.com/nvd/cve-2026-140235) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ... |
+| [CVE-2026-140236](https://avd.aquasec.com/nvd/cve-2026-140236) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140238](https://avd.aquasec.com/nvd/cve-2026-140238) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140239](https://avd.aquasec.com/nvd/cve-2026-140239) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140240](https://avd.aquasec.com/nvd/cve-2026-140240) | 🟠 **HIGH** | `tar` | 8.0.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140246](https://avd.aquasec.com/nvd/cve-2026-140246) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140247](https://avd.aquasec.com/nvd/cve-2026-140247) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140234](https://avd.aquasec.com/nvd/cve-2026-140234) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140234](https://avd.aquasec.com/nvd/cve-2026-140234) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140234](https://avd.aquasec.com/nvd/cve-2026-140234) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140235](https://avd.aquasec.com/nvd/cve-2026-140235) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ... |
+| [CVE-2026-140235](https://avd.aquasec.com/nvd/cve-2026-140235) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ... |
+| [CVE-2026-140235](https://avd.aquasec.com/nvd/cve-2026-140235) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ... |
+| [CVE-2026-140236](https://avd.aquasec.com/nvd/cve-2026-140236) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140236](https://avd.aquasec.com/nvd/cve-2026-140236) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140236](https://avd.aquasec.com/nvd/cve-2026-140236) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140238](https://avd.aquasec.com/nvd/cve-2026-140238) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140238](https://avd.aquasec.com/nvd/cve-2026-140238) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140238](https://avd.aquasec.com/nvd/cve-2026-140238) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140239](https://avd.aquasec.com/nvd/cve-2026-140239) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140239](https://avd.aquasec.com/nvd/cve-2026-140239) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140239](https://avd.aquasec.com/nvd/cve-2026-140239) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140240](https://avd.aquasec.com/nvd/cve-2026-140240) | 🟠 **HIGH** | `tar` | 8.0.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140240](https://avd.aquasec.com/nvd/cve-2026-140240) | 🟠 **HIGH** | `tar` | 8.0.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140240](https://avd.aquasec.com/nvd/cve-2026-140240) | 🟠 **HIGH** | `tar` | 8.0.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140241](https://avd.aquasec.com/nvd/cve-2026-140241) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140241](https://avd.aquasec.com/nvd/cve-2026-140241) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140241](https://avd.aquasec.com/nvd/cve-2026-140241) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140246](https://avd.aquasec.com/nvd/cve-2026-140246) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140246](https://avd.aquasec.com/nvd/cve-2026-140246) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140246](https://avd.aquasec.com/nvd/cve-2026-140246) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140247](https://avd.aquasec.com/nvd/cve-2026-140247) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140247](https://avd.aquasec.com/nvd/cve-2026-140247) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140247](https://avd.aquasec.com/nvd/cve-2026-140247) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140248](https://avd.aquasec.com/nvd/cve-2026-140248) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140248](https://avd.aquasec.com/nvd/cve-2026-140248) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140248](https://avd.aquasec.com/nvd/cve-2026-140248) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140251](https://avd.aquasec.com/nvd/cve-2026-140251) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140251](https://avd.aquasec.com/nvd/cve-2026-140251) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140251](https://avd.aquasec.com/nvd/cve-2026-140251) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140252](https://avd.aquasec.com/nvd/cve-2026-140252) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140252](https://avd.aquasec.com/nvd/cve-2026-140252) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140252](https://avd.aquasec.com/nvd/cve-2026-140252) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
+| [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
 | [CVE-2026-109383](https://avd.aquasec.com/nvd/cve-2026-109383) | 🟠 **HIGH** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Certificate validation bypass via dropped TLS options in Agent |
 | [CVE-2026-109869](https://avd.aquasec.com/nvd/cve-2026-109869) | 🟠 **HIGH** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Denial of Service via unhandled stream error on excessive content encodings |
 | [CVE-2026-19534](https://avd.aquasec.com/nvd/cve-2026-19534) | 🟠 **HIGH** | `undici` | 6.28.1, 7.29.1, 8.10.2 | undici: undici: Denial of Service via unrequested WebSocket subprotocol |
