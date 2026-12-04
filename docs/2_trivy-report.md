@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-03 08:40:40.783929495 +0000 UTC m=+8.277938186
+**Date:** 2026-12-04 15:40:04.002139303 +0000 UTC m=+6.747611704
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -129,7 +129,31 @@
 | [CVE-2026-112314](https://avd.aquasec.com/nvd/cve-2026-112314) | 🟡 **MEDIUM** | `libkrb5support0` | 1.21.3-5+deb13u2 | krb5: MIT krb5 GSS-RPC client memory leak on XID mismatch retries |
 | [CVE-2026-11850](https://avd.aquasec.com/nvd/cve-2026-11850) | 🟡 **MEDIUM** | `libkrb5support0` | 1.21.3-5+deb13u2 | krb5: krb5: integer underflow in berval2tl_data() leads to heap out-of-bounds read |
 | [CVE-2026-58055](https://avd.aquasec.com/nvd/cve-2026-58055) | 🟡 **MEDIUM** | `libnghttp2-14` | 1.64.0-1.1+deb13u2 | nghttp2: nghttp2: HTTP Request/Response Smuggling and Response-Queue Poisoning via ambiguous HTTP/1.1 Upgrade requests |
+| [CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494) | 🟠 **HIGH** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing |
+| [CVE-2026-124709](https://avd.aquasec.com/nvd/cve-2026-124709) | 🟠 **HIGH** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via memory leak in QUIC stream handling |
+| [CVE-2026-107496](https://avd.aquasec.com/nvd/cve-2026-107496) | 🟡 **MEDIUM** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption |
+| [CVE-2026-121482](https://avd.aquasec.com/nvd/cve-2026-121482) | 🟡 **MEDIUM** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message |
+| [CVE-2026-35190](https://avd.aquasec.com/nvd/cve-2026-35190) | 🟡 **MEDIUM** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing |
+| [CVE-2026-84786](https://avd.aquasec.com/nvd/cve-2026-84786) | 🟡 **MEDIUM** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing |
+| [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | 🟡 **MEDIUM** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
+| [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | 🟡 **MEDIUM** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
 | [CVE-2026-124851](https://avd.aquasec.com/nvd/cve-2026-124851) | 🟠 **HIGH** | `libzstd1` | 1.5.7+dfsg-1+deb13u1 | zstd: Zstandard Information Disclosure via Uninitialized Buffer |
+| [CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494) | 🟠 **HIGH** | `openssl` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing |
+| [CVE-2026-124709](https://avd.aquasec.com/nvd/cve-2026-124709) | 🟠 **HIGH** | `openssl` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via memory leak in QUIC stream handling |
+| [CVE-2026-107496](https://avd.aquasec.com/nvd/cve-2026-107496) | 🟡 **MEDIUM** | `openssl` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption |
+| [CVE-2026-121482](https://avd.aquasec.com/nvd/cve-2026-121482) | 🟡 **MEDIUM** | `openssl` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message |
+| [CVE-2026-35190](https://avd.aquasec.com/nvd/cve-2026-35190) | 🟡 **MEDIUM** | `openssl` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing |
+| [CVE-2026-84786](https://avd.aquasec.com/nvd/cve-2026-84786) | 🟡 **MEDIUM** | `openssl` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing |
+| [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | 🟡 **MEDIUM** | `openssl` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
+| [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | 🟡 **MEDIUM** | `openssl` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
+| [CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494) | 🟠 **HIGH** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing |
+| [CVE-2026-124709](https://avd.aquasec.com/nvd/cve-2026-124709) | 🟠 **HIGH** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via memory leak in QUIC stream handling |
+| [CVE-2026-107496](https://avd.aquasec.com/nvd/cve-2026-107496) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption |
+| [CVE-2026-121482](https://avd.aquasec.com/nvd/cve-2026-121482) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message |
+| [CVE-2026-35190](https://avd.aquasec.com/nvd/cve-2026-35190) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing |
+| [CVE-2026-84786](https://avd.aquasec.com/nvd/cve-2026-84786) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing |
+| [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
+| [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
 | [CVE-2026-96512](https://avd.aquasec.com/nvd/cve-2026-96512) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u5 | sudo: sudo: TZ environment variable allows bypass of NOTBEFORE/NOTAFTER time-based authorization |
 | [CVE-2026-85091](https://avd.aquasec.com/nvd/cve-2026-85091) | 🟠 **HIGH** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution |
 | [CVE-2026-27171](https://avd.aquasec.com/nvd/cve-2026-27171) | 🟡 **MEDIUM** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Denial of Service via infinite loop in CRC32 combine functions |
@@ -195,6 +219,10 @@
 | [CVE-2026-102277](https://avd.aquasec.com/nvd/cve-2026-102277) | 🟡 **MEDIUM** | `brace-expansion` | 5.0.12, 3.0.9, 2.1.7, 1.1.21 | brace-expansion: brace-expansion: Denial of Service via crafted brace patterns |
 | [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199) | 🔴 **CRITICAL** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: cross-spawn: Command injection on Windows when spawning batch files |
 | [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199) | 🔴 **CRITICAL** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: cross-spawn: Command injection on Windows when spawning batch files |
+| [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Argument injection on Windows via backslashes before a double quote |
+| [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Argument injection on Windows via backslashes before a double quote |
+| [CVE-2026-144292](https://avd.aquasec.com/nvd/cve-2026-144292) | 🟠 **HIGH** | `dompurify` | 3.5.0 | DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathM ... |
+| [CVE-2026-140391](https://avd.aquasec.com/nvd/cve-2026-140391) | 🟡 **MEDIUM** | `dompurify` | 3.4.18 | DOMPurify before 3.4.18 contains a SAFE_FOR_TEMPLATES bypass that allo ... |
 | [CVE-2026-102673](https://avd.aquasec.com/nvd/cve-2026-102673) | 🟠 **HIGH** | `electron` | 41.10.4, 42.5.2, 43.0.0 | electron: Electron: Sandbox bypass via popups opened from sandboxed iframes |
 | [CVE-2026-102674](https://avd.aquasec.com/nvd/cve-2026-102674) | 🟠 **HIGH** | `electron` | 41.10.6, 42.9.2, 43.4.1, 44.0.0-beta.5 | electron: Electron: Sandbox bypass via popup window creation |
 | [CVE-2026-102675](https://avd.aquasec.com/nvd/cve-2026-102675) | 🟠 **HIGH** | `electron` | 41.10.6, 42.9.2, 43.4.1, 44.0.0-beta.5 | electron: Electron: Cross-origin information disclosure via improper CORS enforcement in custom protocol handlers |
@@ -222,10 +250,10 @@
 | [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2, 13.0.7 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
 | [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2, 13.0.7 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
 | [CVE-2026-118773](https://avd.aquasec.com/nvd/cve-2026-118773) | 🟡 **MEDIUM** | `glob` | 14.0.2, 13.0.7 | glob: glob: Denial of Service (DoS) via incomplete traversal cancellation |
-| [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` |
-| [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` |
-| [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` |
-| [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern` |
+| [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
+| [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
+| [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
+| [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
 | [CVE-2026-111757](https://avd.aquasec.com/nvd/cve-2026-111757) | 🟡 **MEDIUM** | `hono` | 4.13.11 | hono: hono: Information disclosure via malformed percent-encoded paths in serveStatic |
 | [CVE-2026-126355](https://avd.aquasec.com/nvd/cve-2026-126355) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: hono: Cross-Site Request Forgery protection bypass via hyperlink auditing ping requests |
 | [CVE-2026-126356](https://avd.aquasec.com/nvd/cve-2026-126356) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: Hono: Form validation bypass via crafted Content-Type header |
@@ -429,7 +457,7 @@
 | [CVE-2026-112946](https://avd.aquasec.com/nvd/cve-2026-112946) | 🟡 **MEDIUM** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | vite: Vite: Information disclosure via improper module path handling |
 | [CVE-2026-112947](https://avd.aquasec.com/nvd/cve-2026-112947) | 🟡 **MEDIUM** | `vite` | 8.3.3, 8.2.4 | vite: vite: Information disclosure via crafted WebAssembly query parameter |
 | [CVE-2026-112947](https://avd.aquasec.com/nvd/cve-2026-112947) | 🟡 **MEDIUM** | `vite` | 8.3.3, 8.2.4 | vite: vite: Information disclosure via crafted WebAssembly query parameter |
-| [CVE-2026-140009](https://avd.aquasec.com/nvd/cve-2026-140009) | 🟠 **HIGH** | `ws` | 5.2.8, 6.2.7, 7.5.14, 8.23.0 | ws: Memory exhaustion DoS via unbounded automatic pong responses |
+| [CVE-2026-140009](https://avd.aquasec.com/nvd/cve-2026-140009) | 🟠 **HIGH** | `ws` | 5.2.8, 6.2.7, 7.5.14, 8.23.0 | ws is an open source WebSocket client and server for Node.js. Prior to ... |
 
 
 
@@ -449,7 +477,7 @@
 ### Vulnerabilities
 | ID | Severity | Package | Fixed Version | Title |
 | --- | --- | --- | --- | --- |
-| [CVE-2026-140014](https://avd.aquasec.com/nvd/cve-2026-140014) | 🟡 **MEDIUM** | `cookie` | 0.18.3 | cookie: Private cookie nonces can repeat in processes that fork |
+| [CVE-2026-140014](https://avd.aquasec.com/nvd/cve-2026-140014) | 🟡 **MEDIUM** | `cookie` | 0.18.3 | cookie is an HTTP cookie parsing and cookie jar management library for ... |
 | [GHSA-wrw7-89jp-8q8g](https://github.com/advisories/GHSA-wrw7-89jp-8q8g) | 🟡 **MEDIUM** | `glib` | 0.20.0 | Unsoundness in `Iterator` and `DoubleEndedIterator` impls for `glib::VariantStrIter` |
 | [GHSA-c8m5-c952-6cm4](https://github.com/advisories/GHSA-c8m5-c952-6cm4) | 🟡 **MEDIUM** | `rustls` | 0.23.46, 0.24.0-dev.2 | Rustls: Session Debug formatting exposes TLS master secrets and resumption PSKs |
 | [CVE-2026-115905](https://avd.aquasec.com/nvd/cve-2026-115905) | 🔴 **CRITICAL** | `zip` | 9.0.5 | zip2: zip: Critical Parser Differential & Security Control Bypass via Dual-Header Inconsistencies (Zip Cloaking) Leading to Arbitrary File Overwrite & RCE |
