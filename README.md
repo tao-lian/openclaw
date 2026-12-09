@@ -36,7 +36,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 - [OpenClaw GitHub](https://github.com/openclaw/openclaw)
 
 # Trivy Scan Report
-**Date:** 2026-12-08 19:18:16.024829749 +0000 UTC m=+6.952616651
+**Date:** 2026-12-09 22:02:33.711558425 +0000 UTC m=+6.680801357
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -53,6 +53,11 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-8924](https://avd.aquasec.com/nvd/cve-2026-8924) | 🟡 **MEDIUM** | `curl` | 8.14.1-2+deb13u7 | curl: curl: Cookie injection via malicious HTTP server using super cookies |
 | [CVE-2026-109518](https://avd.aquasec.com/nvd/cve-2026-109518) | 🟠 **HIGH** | `libapt-pkg7.0` | 3.0.4 | apt: apt: Remote code execution via hard link reuse during package download retries |
 | [CVE-2026-111497](https://avd.aquasec.com/nvd/cve-2026-111497) | 🔴 **CRITICAL** | `libbrotli1` | 1.1.0-2+deb13u1 | brotli: Out-of-Bounds Write in Google Brotli Decoder |
+| [CVE-2026-136270](https://avd.aquasec.com/nvd/cve-2026-136270) | 🟠 **HIGH** | `libc-bin` | 2.41-12+deb13u6 | The OUTPUT_CHARSET environment variable is not sanitized and is passed ... |
+| [CVE-2026-115819](https://avd.aquasec.com/nvd/cve-2026-115819) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions |
+| [CVE-2026-121757](https://avd.aquasec.com/nvd/cve-2026-121757) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion |
+| [CVE-2026-121758](https://avd.aquasec.com/nvd/cve-2026-121758) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder |
+| [CVE-2026-124024](https://avd.aquasec.com/nvd/cve-2026-124024) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ... |
 | [CVE-2026-18374](https://avd.aquasec.com/nvd/cve-2026-18374) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: glibc: Heap buffer overflow via attacker-controlled fopen mode string |
 | [CVE-2026-19499](https://avd.aquasec.com/nvd/cve-2026-19499) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: Buffer Overflow in strfmon right-justification padding |
 | [CVE-2026-19542](https://avd.aquasec.com/nvd/cve-2026-19542) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: Fix out-of-bounds array write in tdelete |
@@ -62,10 +67,16 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-6791](https://avd.aquasec.com/nvd/cve-2026-6791) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: Glibc: Denial of Service via stack exhaustion during tilde expansion |
 | [CVE-2026-77117](https://avd.aquasec.com/nvd/cve-2026-77117) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: Non-progress DoS in SHIFT_JISX0213 -&gt |
 | [CVE-2026-80489](https://avd.aquasec.com/nvd/cve-2026-80489) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: Non-progress DoS in EUC_JISX0213 -> UCS-4 conversion state |
+| [CVE-2026-84243](https://avd.aquasec.com/nvd/cve-2026-84243) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable |
 | [CVE-2026-8674](https://avd.aquasec.com/nvd/cve-2026-8674) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: glibc DNS stub resolver: Denial of Service via long search domain in configuration |
 | [CVE-2026-86805](https://avd.aquasec.com/nvd/cve-2026-86805) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: glibc: Privilege escalation and arbitrary code execution via TOCTOU race condition in dynamic loader |
 | [CVE-2026-89092](https://avd.aquasec.com/nvd/cve-2026-89092) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: nscd stack overflow leads to degraded DNS resolution |
 | [CVE-2026-95818](https://avd.aquasec.com/nvd/cve-2026-95818) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: glibc: Local attacker can cause denial of service and information disclosure via stack-based buffer overflow. |
+| [CVE-2026-136270](https://avd.aquasec.com/nvd/cve-2026-136270) | 🟠 **HIGH** | `libc6` | 2.41-12+deb13u6 | The OUTPUT_CHARSET environment variable is not sanitized and is passed ... |
+| [CVE-2026-115819](https://avd.aquasec.com/nvd/cve-2026-115819) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions |
+| [CVE-2026-121757](https://avd.aquasec.com/nvd/cve-2026-121757) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion |
+| [CVE-2026-121758](https://avd.aquasec.com/nvd/cve-2026-121758) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder |
+| [CVE-2026-124024](https://avd.aquasec.com/nvd/cve-2026-124024) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ... |
 | [CVE-2026-18374](https://avd.aquasec.com/nvd/cve-2026-18374) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: glibc: Heap buffer overflow via attacker-controlled fopen mode string |
 | [CVE-2026-19499](https://avd.aquasec.com/nvd/cve-2026-19499) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: Buffer Overflow in strfmon right-justification padding |
 | [CVE-2026-19542](https://avd.aquasec.com/nvd/cve-2026-19542) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: Fix out-of-bounds array write in tdelete |
@@ -75,6 +86,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-6791](https://avd.aquasec.com/nvd/cve-2026-6791) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: Glibc: Denial of Service via stack exhaustion during tilde expansion |
 | [CVE-2026-77117](https://avd.aquasec.com/nvd/cve-2026-77117) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: Non-progress DoS in SHIFT_JISX0213 -&gt |
 | [CVE-2026-80489](https://avd.aquasec.com/nvd/cve-2026-80489) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: Non-progress DoS in EUC_JISX0213 -> UCS-4 conversion state |
+| [CVE-2026-84243](https://avd.aquasec.com/nvd/cve-2026-84243) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Arbitrary code execution via directory traversal in LANGUAGE environment variable |
 | [CVE-2026-8674](https://avd.aquasec.com/nvd/cve-2026-8674) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: glibc DNS stub resolver: Denial of Service via long search domain in configuration |
 | [CVE-2026-86805](https://avd.aquasec.com/nvd/cve-2026-86805) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: glibc: Privilege escalation and arbitrary code execution via TOCTOU race condition in dynamic loader |
 | [CVE-2026-89092](https://avd.aquasec.com/nvd/cve-2026-89092) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: nscd stack overflow leads to degraded DNS resolution |
@@ -354,7 +366,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140119](https://avd.aquasec.com/nvd/cve-2026-140119) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140229](https://avd.aquasec.com/nvd/cve-2026-140229) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Denial of Service via deeply nested symbolic link path |
 | [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140234](https://avd.aquasec.com/nvd/cve-2026-140234) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140235](https://avd.aquasec.com/nvd/cve-2026-140235) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ... |
@@ -374,7 +386,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140119](https://avd.aquasec.com/nvd/cve-2026-140119) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140229](https://avd.aquasec.com/nvd/cve-2026-140229) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Denial of Service via deeply nested symbolic link path |
 | [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140234](https://avd.aquasec.com/nvd/cve-2026-140234) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140235](https://avd.aquasec.com/nvd/cve-2026-140235) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ... |
@@ -399,9 +411,9 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140229](https://avd.aquasec.com/nvd/cve-2026-140229) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140229](https://avd.aquasec.com/nvd/cve-2026-140229) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140229](https://avd.aquasec.com/nvd/cve-2026-140229) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Denial of Service via deeply nested symbolic link path |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Denial of Service via deeply nested symbolic link path |
+| [CVE-2026-140230](https://avd.aquasec.com/nvd/cve-2026-140230) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Denial of Service via deeply nested symbolic link path |
 | [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140231](https://avd.aquasec.com/nvd/cve-2026-140231) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
