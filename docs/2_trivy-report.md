@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-09 22:02:33.711558425 +0000 UTC m=+6.680801357
+**Date:** 2026-12-10 23:44:48.054740425 +0000 UTC m=+7.297761283
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -16,7 +16,7 @@
 | [CVE-2026-8924](https://avd.aquasec.com/nvd/cve-2026-8924) | 🟡 **MEDIUM** | `curl` | 8.14.1-2+deb13u7 | curl: curl: Cookie injection via malicious HTTP server using super cookies |
 | [CVE-2026-109518](https://avd.aquasec.com/nvd/cve-2026-109518) | 🟠 **HIGH** | `libapt-pkg7.0` | 3.0.4 | apt: apt: Remote code execution via hard link reuse during package download retries |
 | [CVE-2026-111497](https://avd.aquasec.com/nvd/cve-2026-111497) | 🔴 **CRITICAL** | `libbrotli1` | 1.1.0-2+deb13u1 | brotli: Out-of-Bounds Write in Google Brotli Decoder |
-| [CVE-2026-136270](https://avd.aquasec.com/nvd/cve-2026-136270) | 🟠 **HIGH** | `libc-bin` | 2.41-12+deb13u6 | The OUTPUT_CHARSET environment variable is not sanitized and is passed ... |
+| [CVE-2026-136270](https://avd.aquasec.com/nvd/cve-2026-136270) | 🟠 **HIGH** | `libc-bin` | 2.41-12+deb13u6 | glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable |
 | [CVE-2026-115819](https://avd.aquasec.com/nvd/cve-2026-115819) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions |
 | [CVE-2026-121757](https://avd.aquasec.com/nvd/cve-2026-121757) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion |
 | [CVE-2026-121758](https://avd.aquasec.com/nvd/cve-2026-121758) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder |
@@ -35,7 +35,7 @@
 | [CVE-2026-86805](https://avd.aquasec.com/nvd/cve-2026-86805) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: glibc: Privilege escalation and arbitrary code execution via TOCTOU race condition in dynamic loader |
 | [CVE-2026-89092](https://avd.aquasec.com/nvd/cve-2026-89092) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: nscd stack overflow leads to degraded DNS resolution |
 | [CVE-2026-95818](https://avd.aquasec.com/nvd/cve-2026-95818) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: glibc: Local attacker can cause denial of service and information disclosure via stack-based buffer overflow. |
-| [CVE-2026-136270](https://avd.aquasec.com/nvd/cve-2026-136270) | 🟠 **HIGH** | `libc6` | 2.41-12+deb13u6 | The OUTPUT_CHARSET environment variable is not sanitized and is passed ... |
+| [CVE-2026-136270](https://avd.aquasec.com/nvd/cve-2026-136270) | 🟠 **HIGH** | `libc6` | 2.41-12+deb13u6 | glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable |
 | [CVE-2026-115819](https://avd.aquasec.com/nvd/cve-2026-115819) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions |
 | [CVE-2026-121757](https://avd.aquasec.com/nvd/cve-2026-121757) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion |
 | [CVE-2026-121758](https://avd.aquasec.com/nvd/cve-2026-121758) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder |
@@ -235,6 +235,9 @@
 | [CVE-2026-137197](https://avd.aquasec.com/nvd/cve-2026-137197) | 🟠 **HIGH** | `cross-spawn` | 7.1.1, 6.0.8 | cross-spawn: Command injection on Windows when the command is not a plain program name or path |
 | [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Argument injection on Windows via backslashes before a double quote |
 | [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Argument injection on Windows via backslashes before a double quote |
+| [CVE-2026-141399](https://avd.aquasec.com/nvd/cve-2026-141399) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what: Serializing deeply nested selector ASTs exhausts the call stack |
+| [CVE-2026-141400](https://avd.aquasec.com/nvd/cve-2026-141400) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what: Deeply nested selectors overflow the parser call stack |
+| [CVE-2026-141401](https://avd.aquasec.com/nvd/cve-2026-141401) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) |
 | [CVE-2026-144292](https://avd.aquasec.com/nvd/cve-2026-144292) | 🟠 **HIGH** | `dompurify` | 3.5.0 | DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathM ... |
 | [CVE-2026-140391](https://avd.aquasec.com/nvd/cve-2026-140391) | 🟡 **MEDIUM** | `dompurify` | 3.4.18 | DOMPurify before 3.4.18 contains a SAFE_FOR_TEMPLATES bypass that allo ... |
 | [CVE-2026-102673](https://avd.aquasec.com/nvd/cve-2026-102673) | 🟠 **HIGH** | `electron` | 41.10.4, 42.5.2, 43.0.0 | electron: Electron: Sandbox bypass via popups opened from sandboxed iframes |
