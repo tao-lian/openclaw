@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-12 00:09:26.196193971 +0000 UTC m=+8.289343692
+**Date:** 2026-12-12 22:55:01.520238591 +0000 UTC m=+8.679907953
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -20,7 +20,7 @@
 | [CVE-2026-115819](https://avd.aquasec.com/nvd/cve-2026-115819) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions |
 | [CVE-2026-121757](https://avd.aquasec.com/nvd/cve-2026-121757) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion |
 | [CVE-2026-121758](https://avd.aquasec.com/nvd/cve-2026-121758) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder |
-| [CVE-2026-124024](https://avd.aquasec.com/nvd/cve-2026-124024) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ... |
+| [CVE-2026-124024](https://avd.aquasec.com/nvd/cve-2026-124024) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via buffer over-read during character conversion |
 | [CVE-2026-18374](https://avd.aquasec.com/nvd/cve-2026-18374) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: glibc: Heap buffer overflow via attacker-controlled fopen mode string |
 | [CVE-2026-19499](https://avd.aquasec.com/nvd/cve-2026-19499) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: Buffer Overflow in strfmon right-justification padding |
 | [CVE-2026-19542](https://avd.aquasec.com/nvd/cve-2026-19542) | 🟡 **MEDIUM** | `libc-bin` | 2.41-12+deb13u5 | glibc: Fix out-of-bounds array write in tdelete |
@@ -39,7 +39,7 @@
 | [CVE-2026-115819](https://avd.aquasec.com/nvd/cve-2026-115819) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions |
 | [CVE-2026-121757](https://avd.aquasec.com/nvd/cve-2026-121757) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion |
 | [CVE-2026-121758](https://avd.aquasec.com/nvd/cve-2026-121758) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder |
-| [CVE-2026-124024](https://avd.aquasec.com/nvd/cve-2026-124024) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ... |
+| [CVE-2026-124024](https://avd.aquasec.com/nvd/cve-2026-124024) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u6 | glibc: glibc: Denial of Service via buffer over-read during character conversion |
 | [CVE-2026-18374](https://avd.aquasec.com/nvd/cve-2026-18374) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: glibc: Heap buffer overflow via attacker-controlled fopen mode string |
 | [CVE-2026-19499](https://avd.aquasec.com/nvd/cve-2026-19499) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: Buffer Overflow in strfmon right-justification padding |
 | [CVE-2026-19542](https://avd.aquasec.com/nvd/cve-2026-19542) | 🟡 **MEDIUM** | `libc6` | 2.41-12+deb13u5 | glibc: Fix out-of-bounds array write in tdelete |
