@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-12 22:55:01.520238591 +0000 UTC m=+8.679907953
+**Date:** 2026-12-13 22:35:15.547267883 +0000 UTC m=+6.126568925
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
