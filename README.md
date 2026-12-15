@@ -36,7 +36,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 - [OpenClaw GitHub](https://github.com/openclaw/openclaw)
 
 # Trivy Scan Report
-**Date:** 2026-12-13 22:35:15.547267883 +0000 UTC m=+6.126568925
+**Date:** 2026-12-15 03:11:05.272426526 +0000 UTC m=+6.333039647
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -272,9 +272,9 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-137197](https://avd.aquasec.com/nvd/cve-2026-137197) | 🟠 **HIGH** | `cross-spawn` | 7.1.1, 6.0.8 | cross-spawn: Command injection on Windows when the command is not a plain program name or path |
 | [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Argument injection on Windows via backslashes before a double quote |
 | [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Argument injection on Windows via backslashes before a double quote |
-| [CVE-2026-141399](https://avd.aquasec.com/nvd/cve-2026-141399) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what: Serializing deeply nested selector ASTs exhausts the call stack |
-| [CVE-2026-141400](https://avd.aquasec.com/nvd/cve-2026-141400) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what: Deeply nested selectors overflow the parser call stack |
-| [CVE-2026-141401](https://avd.aquasec.com/nvd/cve-2026-141401) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) |
+| [CVE-2026-141399](https://avd.aquasec.com/nvd/cve-2026-141399) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what is a CSS selector parser. From 3.0.0 until 8.1.0, application ... |
+| [CVE-2026-141400](https://avd.aquasec.com/nvd/cve-2026-141400) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what is a CSS selector parser. From 2.0.0 until 8.1.0, application ... |
+| [CVE-2026-141401](https://avd.aquasec.com/nvd/cve-2026-141401) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what is a CSS selector parser. From 3.0.0 until 8.1.0, application ... |
 | [CVE-2026-144292](https://avd.aquasec.com/nvd/cve-2026-144292) | 🟠 **HIGH** | `dompurify` | 3.5.0 | DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathM ... |
 | [CVE-2026-140391](https://avd.aquasec.com/nvd/cve-2026-140391) | 🟡 **MEDIUM** | `dompurify` | 3.4.18 | DOMPurify before 3.4.18 contains a SAFE_FOR_TEMPLATES bypass that allo ... |
 | [CVE-2026-102673](https://avd.aquasec.com/nvd/cve-2026-102673) | 🟠 **HIGH** | `electron` | 41.10.4, 42.5.2, 43.0.0 | electron: Electron: Sandbox bypass via popups opened from sandboxed iframes |
