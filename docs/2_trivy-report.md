@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-15 03:11:05.272426526 +0000 UTC m=+6.333039647
+**Date:** 2026-12-16 02:48:22.145150368 +0000 UTC m=+6.475508847
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -328,6 +328,14 @@
 | [CVE-2026-104844](https://avd.aquasec.com/nvd/cve-2026-104844) | 🟡 **MEDIUM** | `postcss-selector-parser` | 7.1.6, 6.1.5 | postcss-selector-parser: postcss-selector-parser: Denial of Service via crafted CSS selectors |
 | [CVE-2026-110816](https://avd.aquasec.com/nvd/cve-2026-110816) | 🟡 **MEDIUM** | `qs` | 6.16.1 | qs: qs: Denial of Service via unhandled exception during array serialization |
 | [CVE-2026-116795](https://avd.aquasec.com/nvd/cve-2026-116795) | 🟠 **HIGH** | `re2js` | 2.8.7 | re2js: re2js: Denial of service via repeated regular expression matching with lookbehinds |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
 | [GHSA-r4xh-jqrq-34v2](https://github.com/advisories/GHSA-r4xh-jqrq-34v2) | 🟡 **MEDIUM** | `smol-toml` | 1.9.0 | smol-toml: Quadratic-time parse() from parseKey rescanning to end of document on each key line |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140119](https://avd.aquasec.com/nvd/cve-2026-140119) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
