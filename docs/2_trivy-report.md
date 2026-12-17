@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-16 17:46:36.826707513 +0000 UTC m=+1.389693972
+**Date:** 2026-12-17 13:58:34.835322126 +0000 UTC m=+7.088889688
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -150,6 +150,7 @@
 | [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | 🟡 **MEDIUM** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
 | [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | 🟡 **MEDIUM** | `libssl3t64` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
 | [CVE-2026-124851](https://avd.aquasec.com/nvd/cve-2026-124851) | 🟠 **HIGH** | `libzstd1` | 1.5.7+dfsg-1+deb13u1 | zstd: Zstandard Information Disclosure via Uninitialized Buffer |
+| [CVE-2026-150246](https://avd.aquasec.com/nvd/cve-2026-150246) | 🟠 **HIGH** | `login.defs` | 1:4.17.5-0+deb13u1 | shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root |
 | [CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494) | 🟠 **HIGH** | `openssl` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing |
 | [CVE-2026-124709](https://avd.aquasec.com/nvd/cve-2026-124709) | 🟠 **HIGH** | `openssl` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via memory leak in QUIC stream handling |
 | [CVE-2026-107496](https://avd.aquasec.com/nvd/cve-2026-107496) | 🟡 **MEDIUM** | `openssl` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption |
@@ -166,6 +167,7 @@
 | [CVE-2026-84786](https://avd.aquasec.com/nvd/cve-2026-84786) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing |
 | [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
 | [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
+| [CVE-2026-150246](https://avd.aquasec.com/nvd/cve-2026-150246) | 🟠 **HIGH** | `passwd` | 1:4.17.5-0+deb13u1 | shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root |
 | [CVE-2026-96512](https://avd.aquasec.com/nvd/cve-2026-96512) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u5 | sudo: sudo: TZ environment variable allows bypass of NOTBEFORE/NOTAFTER time-based authorization |
 | [CVE-2026-85091](https://avd.aquasec.com/nvd/cve-2026-85091) | 🟠 **HIGH** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution |
 | [CVE-2026-27171](https://avd.aquasec.com/nvd/cve-2026-27171) | 🟡 **MEDIUM** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Denial of Service via infinite loop in CRC32 combine functions |
@@ -492,6 +494,8 @@
 | [CVE-2026-109924](https://avd.aquasec.com/nvd/cve-2026-109924) | 🟡 **MEDIUM** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Denial of Service via memory exhaustion in EventSource client |
 | [CVE-2026-109932](https://avd.aquasec.com/nvd/cve-2026-109932) | 🟡 **MEDIUM** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Denial of Service via unbounded WebSocket PONG buffering |
 | [CVE-2026-87029](https://avd.aquasec.com/nvd/cve-2026-87029) | 🟡 **MEDIUM** | `undici` | 7.30.1, 8.12.2 | undici: undici: Denial of Service via unhandled exception in decompress interceptor |
+| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | vite: vite-plus: Vite: Remote code execution using `__vite-browser-external` virtual module |
+| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | vite: vite-plus: Vite: Remote code execution using `__vite-browser-external` virtual module |
 | [CVE-2026-112942](https://avd.aquasec.com/nvd/cve-2026-112942) | 🟠 **HIGH** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | launch-editor: launch-editor: Command injection via improper file path validation |
 | [CVE-2026-112942](https://avd.aquasec.com/nvd/cve-2026-112942) | 🟠 **HIGH** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | launch-editor: launch-editor: Command injection via improper file path validation |
 | [CVE-2026-112943](https://avd.aquasec.com/nvd/cve-2026-112943) | 🟡 **MEDIUM** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | launch-editor: launch-editor: Arbitrary code execution via improper argument escaping on Windows |
@@ -666,6 +670,11 @@
 | [CVE-2026-78667](https://avd.aquasec.com/nvd/cve-2026-78667) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang: golang: Denial of Service via crafted HTTP Range headers |
 | [CVE-2026-78669](https://avd.aquasec.com/nvd/cve-2026-78669) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames |
 | [CVE-2026-97031](https://avd.aquasec.com/nvd/cve-2026-97031) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references |
+| [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | Conversion of Unicode hostnames to ASCII did not limit the maximum siz ... |
+| [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
+| [CVE-2026-97048](https://avd.aquasec.com/nvd/cve-2026-97048) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A maliciously-crafted Content-Type or Content-Disposition header could ... |
+| [CVE-2026-97049](https://avd.aquasec.com/nvd/cve-2026-97049) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A Content-Disposition header containing a small field and/or file name ... |
+| [CVE-2026-97053](https://avd.aquasec.com/nvd/cve-2026-97053) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | Under certain circumstances, an HTTPS proxy could observe the content  ... |
 | [CVE-2026-56866](https://avd.aquasec.com/nvd/cve-2026-56866) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections |
 | [CVE-2026-78659](https://avd.aquasec.com/nvd/cve-2026-78659) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion |
 | [CVE-2026-78660](https://avd.aquasec.com/nvd/cve-2026-78660) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers |
@@ -699,6 +708,12 @@
 | [CVE-2026-78667](https://avd.aquasec.com/nvd/cve-2026-78667) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang: golang: Denial of Service via crafted HTTP Range headers |
 | [CVE-2026-78669](https://avd.aquasec.com/nvd/cve-2026-78669) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames |
 | [CVE-2026-97031](https://avd.aquasec.com/nvd/cve-2026-97031) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references |
+| [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | Conversion of Unicode hostnames to ASCII did not limit the maximum siz ... |
+| [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
+| [CVE-2026-97048](https://avd.aquasec.com/nvd/cve-2026-97048) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A maliciously-crafted Content-Type or Content-Disposition header could ... |
+| [CVE-2026-97049](https://avd.aquasec.com/nvd/cve-2026-97049) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A Content-Disposition header containing a small field and/or file name ... |
+| [CVE-2026-97050](https://avd.aquasec.com/nvd/cve-2026-97050) | 🟠 **HIGH** | `stdlib` | 1.27.5 | When using the ReportErrorsWithLegacySemantics(true) option (always se ... |
+| [CVE-2026-97053](https://avd.aquasec.com/nvd/cve-2026-97053) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | Under certain circumstances, an HTTPS proxy could observe the content  ... |
 | [CVE-2026-56866](https://avd.aquasec.com/nvd/cve-2026-56866) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang: golang: Cross-user response poisoning via desynchronized HTTP CONNECT connections |
 | [CVE-2026-78659](https://avd.aquasec.com/nvd/cve-2026-78659) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion |
 | [CVE-2026-78660](https://avd.aquasec.com/nvd/cve-2026-78660) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang: golang.org/x/net/http2: net/http: HTTP response smuggling via malformed HTTP/2 framing headers |
