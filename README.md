@@ -36,7 +36,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 - [OpenClaw GitHub](https://github.com/openclaw/openclaw)
 
 # Trivy Scan Report
-**Date:** 2026-12-17 13:58:34.835322126 +0000 UTC m=+7.088889688
+**Date:** 2026-12-18 13:38:59.022128987 +0000 UTC m=+7.255897181
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -294,10 +294,10 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-76172](https://avd.aquasec.com/nvd/cve-2026-76172) | 🟠 **HIGH** | `fast-uri` | 2.4.5, 3.1.6, 4.1.3 | fast-uri: fast-uri: URI parsing flaw enables server-side request forgery and redirects |
 | [CVE-2026-84292](https://avd.aquasec.com/nvd/cve-2026-84292) | 🟠 **HIGH** | `fast-uri` | 2.4.6, 3.1.7, 4.1.4 | fast-uri: fast-uri: Authority Injection via Unvalidated Port Serialization |
 | [CVE-2026-110180](https://avd.aquasec.com/nvd/cve-2026-110180) | 🟡 **MEDIUM** | `fast-uri` | 2.4.8, 3.1.9, 4.2.3 | fast-uri: fast-uri: Security policy bypass via improper host canonicalization |
-| [CVE-2026-110306](https://avd.aquasec.com/nvd/cve-2026-110306) | 🟡 **MEDIUM** | `fast-uri` | 2.4.8, 3.1.9, 4.2.3 | fast-uri: fast-uri: Cross-Site Scripting via improper URI scheme decoding |
+| [CVE-2026-110306](https://avd.aquasec.com/nvd/cve-2026-110306) | 🟡 **MEDIUM** | `fast-uri` | 2.4.8, 3.1.9, 4.2.3 | fast-uri is a dependency-free RFC 3986 URI parser and serializer for N ... |
 | [CVE-2026-86472](https://avd.aquasec.com/nvd/cve-2026-86472) | 🟡 **MEDIUM** | `fast-uri` | 2.4.7, 3.1.8, 4.1.5 | fast-uri: fast-uri: Security bypass due to inconsistent host case normalization |
 | [CVE-2026-110180](https://avd.aquasec.com/nvd/cve-2026-110180) | 🟡 **MEDIUM** | `fast-uri` | 2.4.8, 3.1.9, 4.2.3 | fast-uri: fast-uri: Security policy bypass via improper host canonicalization |
-| [CVE-2026-110306](https://avd.aquasec.com/nvd/cve-2026-110306) | 🟡 **MEDIUM** | `fast-uri` | 2.4.8, 3.1.9, 4.2.3 | fast-uri: fast-uri: Cross-Site Scripting via improper URI scheme decoding |
+| [CVE-2026-110306](https://avd.aquasec.com/nvd/cve-2026-110306) | 🟡 **MEDIUM** | `fast-uri` | 2.4.8, 3.1.9, 4.2.3 | fast-uri is a dependency-free RFC 3986 URI parser and serializer for N ... |
 | [CVE-2026-141469](https://avd.aquasec.com/nvd/cve-2026-141469) | 🟡 **MEDIUM** | `fast-xml-parser` | 5.12.1 | fast-xml-parser allows users to process XML from JS object without C/C ... |
 | [CVE-2026-111755](https://avd.aquasec.com/nvd/cve-2026-111755) | 🟠 **HIGH** | `follow-redirects` | 1.16.1 | follow-redirects: follow-redirects: Information disclosure via improper regular expression escaping in sensitive header filtering |
 | [CVE-2026-111756](https://avd.aquasec.com/nvd/cve-2026-111756) | 🟠 **HIGH** | `follow-redirects` | 1.16.1 | follow-redirects: follow-redirects: Information disclosure via array-formatted headers during cross-origin redirects |
@@ -367,14 +367,14 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-104844](https://avd.aquasec.com/nvd/cve-2026-104844) | 🟡 **MEDIUM** | `postcss-selector-parser` | 7.1.6, 6.1.5 | postcss-selector-parser: postcss-selector-parser: Denial of Service via crafted CSS selectors |
 | [CVE-2026-110816](https://avd.aquasec.com/nvd/cve-2026-110816) | 🟡 **MEDIUM** | `qs` | 6.16.1 | qs: qs: Denial of Service via unhandled exception during array serialization |
 | [CVE-2026-116795](https://avd.aquasec.com/nvd/cve-2026-116795) | 🟠 **HIGH** | `re2js` | 2.8.7 | re2js: re2js: Denial of service via repeated regular expression matching with lookbehinds |
-| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
-| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
-| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
-| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
-| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
-| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
-| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
-| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ... |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ... |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ... |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ... |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ... |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ... |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ... |
+| [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ... |
 | [GHSA-r4xh-jqrq-34v2](https://github.com/advisories/GHSA-r4xh-jqrq-34v2) | 🟡 **MEDIUM** | `smol-toml` | 1.9.0 | smol-toml: Quadratic-time parse() from parseKey rescanning to end of document on each key line |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140119](https://avd.aquasec.com/nvd/cve-2026-140119) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
@@ -388,7 +388,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140239](https://avd.aquasec.com/nvd/cve-2026-140239) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation |
 | [CVE-2026-140240](https://avd.aquasec.com/nvd/cve-2026-140240) | 🟠 **HIGH** | `tar` | 8.0.2 | tar: node-tar: Denial of Service via crafted archive path handling |
 | [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | tar: node-tar: Denial of Service via non-finite PAX header size |
-| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Information disclosure via improper symbolic link path resolution |
 | [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
 | [CVE-2026-140246](https://avd.aquasec.com/nvd/cve-2026-140246) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140247](https://avd.aquasec.com/nvd/cve-2026-140247) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
@@ -408,7 +408,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140239](https://avd.aquasec.com/nvd/cve-2026-140239) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation |
 | [CVE-2026-140240](https://avd.aquasec.com/nvd/cve-2026-140240) | 🟠 **HIGH** | `tar` | 8.0.2 | tar: node-tar: Denial of Service via crafted archive path handling |
 | [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | tar: node-tar: Denial of Service via non-finite PAX header size |
-| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Information disclosure via improper symbolic link path resolution |
 | [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
 | [CVE-2026-140246](https://avd.aquasec.com/nvd/cve-2026-140246) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140247](https://avd.aquasec.com/nvd/cve-2026-140247) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
@@ -454,9 +454,9 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | tar: node-tar: Denial of Service via non-finite PAX header size |
 | [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | tar: node-tar: Denial of Service via non-finite PAX header size |
 | [CVE-2026-140242](https://avd.aquasec.com/nvd/cve-2026-140242) | 🟠 **HIGH** | `tar` | 7.5.24 | tar: node-tar: Denial of Service via non-finite PAX header size |
-| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Information disclosure via improper symbolic link path resolution |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Information disclosure via improper symbolic link path resolution |
+| [CVE-2026-140244](https://avd.aquasec.com/nvd/cve-2026-140244) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Information disclosure via improper symbolic link path resolution |
 | [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
 | [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
 | [CVE-2026-140245](https://avd.aquasec.com/nvd/cve-2026-140245) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
@@ -707,7 +707,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-78667](https://avd.aquasec.com/nvd/cve-2026-78667) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang: golang: Denial of Service via crafted HTTP Range headers |
 | [CVE-2026-78669](https://avd.aquasec.com/nvd/cve-2026-78669) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames |
 | [CVE-2026-97031](https://avd.aquasec.com/nvd/cve-2026-97031) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references |
-| [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | Conversion of Unicode hostnames to ASCII did not limit the maximum siz ... |
+| [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |
 | [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
 | [CVE-2026-97048](https://avd.aquasec.com/nvd/cve-2026-97048) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A maliciously-crafted Content-Type or Content-Disposition header could ... |
 | [CVE-2026-97049](https://avd.aquasec.com/nvd/cve-2026-97049) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A Content-Disposition header containing a small field and/or file name ... |
@@ -745,7 +745,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-78667](https://avd.aquasec.com/nvd/cve-2026-78667) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: golang: golang: Denial of Service via crafted HTTP Range headers |
 | [CVE-2026-78669](https://avd.aquasec.com/nvd/cve-2026-78669) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames |
 | [CVE-2026-97031](https://avd.aquasec.com/nvd/cve-2026-97031) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references |
-| [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | Conversion of Unicode hostnames to ASCII did not limit the maximum siz ... |
+| [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |
 | [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
 | [CVE-2026-97048](https://avd.aquasec.com/nvd/cve-2026-97048) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A maliciously-crafted Content-Type or Content-Disposition header could ... |
 | [CVE-2026-97049](https://avd.aquasec.com/nvd/cve-2026-97049) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A Content-Disposition header containing a small field and/or file name ... |
