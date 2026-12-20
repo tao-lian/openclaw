@@ -36,7 +36,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 - [OpenClaw GitHub](https://github.com/openclaw/openclaw)
 
 # Trivy Scan Report
-**Date:** 2026-12-19 12:57:03.010873034 +0000 UTC m=+5.887292015
+**Date:** 2026-12-20 13:02:10.311725915 +0000 UTC m=+6.373307420
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -531,8 +531,8 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-109924](https://avd.aquasec.com/nvd/cve-2026-109924) | 🟡 **MEDIUM** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Denial of Service via memory exhaustion in EventSource client |
 | [CVE-2026-109932](https://avd.aquasec.com/nvd/cve-2026-109932) | 🟡 **MEDIUM** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Denial of Service via unbounded WebSocket PONG buffering |
 | [CVE-2026-87029](https://avd.aquasec.com/nvd/cve-2026-87029) | 🟡 **MEDIUM** | `undici` | 7.30.1, 8.12.2 | undici: undici: Denial of Service via unhandled exception in decompress interceptor |
-| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | vite: vite-plus: Vite: Remote code execution using `__vite-browser-external` virtual module |
-| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | vite: vite-plus: Vite: Remote code execution using `__vite-browser-external` virtual module |
+| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | Vite: Network-exposed development server permits remote code execution |
+| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | Vite: Network-exposed development server permits remote code execution |
 | [CVE-2026-112942](https://avd.aquasec.com/nvd/cve-2026-112942) | 🟠 **HIGH** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | launch-editor: launch-editor: Command injection via improper file path validation |
 | [CVE-2026-112942](https://avd.aquasec.com/nvd/cve-2026-112942) | 🟠 **HIGH** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | launch-editor: launch-editor: Command injection via improper file path validation |
 | [CVE-2026-112943](https://avd.aquasec.com/nvd/cve-2026-112943) | 🟡 **MEDIUM** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | launch-editor: launch-editor: Arbitrary code execution via improper argument escaping on Windows |
