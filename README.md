@@ -36,7 +36,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 - [OpenClaw GitHub](https://github.com/openclaw/openclaw)
 
 # Trivy Scan Report
-**Date:** 2026-12-20 13:02:10.311725915 +0000 UTC m=+6.373307420
+**Date:** 2026-12-21 16:38:25.211135363 +0000 UTC m=+6.261926980
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -205,7 +205,9 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
 | [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
 | [CVE-2026-150246](https://avd.aquasec.com/nvd/cve-2026-150246) | 🟠 **HIGH** | `passwd` | 1:4.17.5-0+deb13u1 | shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root |
+| [CVE-2026-150135](https://avd.aquasec.com/nvd/cve-2026-150135) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u7 | sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd |
 | [CVE-2026-96512](https://avd.aquasec.com/nvd/cve-2026-96512) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u5 | sudo: sudo: TZ environment variable allows bypass of NOTBEFORE/NOTAFTER time-based authorization |
+| [CVE-2026-149763](https://avd.aquasec.com/nvd/cve-2026-149763) | 🟡 **MEDIUM** | `sudo` | 1.9.16p2-3+deb13u7 | Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ... |
 | [CVE-2026-85091](https://avd.aquasec.com/nvd/cve-2026-85091) | 🟠 **HIGH** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution |
 | [CVE-2026-27171](https://avd.aquasec.com/nvd/cve-2026-27171) | 🟡 **MEDIUM** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Denial of Service via infinite loop in CRC32 combine functions |
 
@@ -531,8 +533,8 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-109924](https://avd.aquasec.com/nvd/cve-2026-109924) | 🟡 **MEDIUM** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Denial of Service via memory exhaustion in EventSource client |
 | [CVE-2026-109932](https://avd.aquasec.com/nvd/cve-2026-109932) | 🟡 **MEDIUM** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Denial of Service via unbounded WebSocket PONG buffering |
 | [CVE-2026-87029](https://avd.aquasec.com/nvd/cve-2026-87029) | 🟡 **MEDIUM** | `undici` | 7.30.1, 8.12.2 | undici: undici: Denial of Service via unhandled exception in decompress interceptor |
-| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | Vite: Network-exposed development server permits remote code execution |
-| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | Vite: Network-exposed development server permits remote code execution |
+| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | vite: vite-plus: Vite: Remote code execution using `__vite-browser-external` virtual module |
+| [CVE-2026-140097](https://avd.aquasec.com/nvd/cve-2026-140097) | 🔴 **CRITICAL** | `vite` | 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6 | vite: vite-plus: Vite: Remote code execution using `__vite-browser-external` virtual module |
 | [CVE-2026-112942](https://avd.aquasec.com/nvd/cve-2026-112942) | 🟠 **HIGH** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | launch-editor: launch-editor: Command injection via improper file path validation |
 | [CVE-2026-112942](https://avd.aquasec.com/nvd/cve-2026-112942) | 🟠 **HIGH** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | launch-editor: launch-editor: Command injection via improper file path validation |
 | [CVE-2026-112943](https://avd.aquasec.com/nvd/cve-2026-112943) | 🟡 **MEDIUM** | `vite` | 8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4 | launch-editor: launch-editor: Arbitrary code execution via improper argument escaping on Windows |
@@ -708,7 +710,6 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-78669](https://avd.aquasec.com/nvd/cve-2026-78669) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames |
 | [CVE-2026-97031](https://avd.aquasec.com/nvd/cve-2026-97031) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references |
 | [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |
-| [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
 | [CVE-2026-97048](https://avd.aquasec.com/nvd/cve-2026-97048) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A maliciously-crafted Content-Type or Content-Disposition header could ... |
 | [CVE-2026-97049](https://avd.aquasec.com/nvd/cve-2026-97049) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A Content-Disposition header containing a small field and/or file name ... |
 | [CVE-2026-97053](https://avd.aquasec.com/nvd/cve-2026-97053) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | Under certain circumstances, an HTTPS proxy could observe the content  ... |
@@ -721,6 +722,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-94448](https://avd.aquasec.com/nvd/cve-2026-94448) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals |
 | [CVE-2026-97030](https://avd.aquasec.com/nvd/cve-2026-97030) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword |
 | [CVE-2026-97032](https://avd.aquasec.com/nvd/cve-2026-97032) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification |
+| [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | 🟡 **MEDIUM** | `stdlib` | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
 | [CVE-2026-97054](https://avd.aquasec.com/nvd/cve-2026-97054) | 🟡 **MEDIUM** | `stdlib` | 1.26.11, 1.27.4 | net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests |
 
 
@@ -746,7 +748,6 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-78669](https://avd.aquasec.com/nvd/cve-2026-78669) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames |
 | [CVE-2026-97031](https://avd.aquasec.com/nvd/cve-2026-97031) | 🟠 **HIGH** | `stdlib` | 1.26.9, 1.27.2 | crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references |
 | [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |
-| [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
 | [CVE-2026-97048](https://avd.aquasec.com/nvd/cve-2026-97048) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A maliciously-crafted Content-Type or Content-Disposition header could ... |
 | [CVE-2026-97049](https://avd.aquasec.com/nvd/cve-2026-97049) | 🟠 **HIGH** | `stdlib` | 1.26.12, 1.27.5 | A Content-Disposition header containing a small field and/or file name ... |
 | [CVE-2026-97050](https://avd.aquasec.com/nvd/cve-2026-97050) | 🟠 **HIGH** | `stdlib` | 1.27.5 | When using the ReportErrorsWithLegacySemantics(true) option (always se ... |
@@ -760,6 +761,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-94448](https://avd.aquasec.com/nvd/cve-2026-94448) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | html/template: golang: golang: cross-site scripting via consecutive expressions in JavaScript template literals |
 | [CVE-2026-97030](https://avd.aquasec.com/nvd/cve-2026-97030) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | html/template: golang: html/template: Cross-site scripting via improper escaping of yield keyword |
 | [CVE-2026-97032](https://avd.aquasec.com/nvd/cve-2026-97032) | 🟡 **MEDIUM** | `stdlib` | 1.26.9, 1.27.2 | net/http: net/http/internal/http2: golang: golang.org/x/net/http2: net/http: Denial of Service via concurrent HPACK encoder modification |
+| [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | 🟡 **MEDIUM** | `stdlib` | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
 | [CVE-2026-97054](https://avd.aquasec.com/nvd/cve-2026-97054) | 🟡 **MEDIUM** | `stdlib` | 1.26.11, 1.27.4 | net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests |
 
 
