@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-21 16:38:25.211135363 +0000 UTC m=+6.261926980
+**Date:** 2026-12-22 14:47:43.134312534 +0000 UTC m=+7.760100584
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -168,9 +168,9 @@
 | [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
 | [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
 | [CVE-2026-150246](https://avd.aquasec.com/nvd/cve-2026-150246) | 🟠 **HIGH** | `passwd` | 1:4.17.5-0+deb13u1 | shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root |
-| [CVE-2026-150135](https://avd.aquasec.com/nvd/cve-2026-150135) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u7 | sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd |
+| [CVE-2026-150135](https://avd.aquasec.com/nvd/cve-2026-150135) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u8 | sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd |
 | [CVE-2026-96512](https://avd.aquasec.com/nvd/cve-2026-96512) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u5 | sudo: sudo: TZ environment variable allows bypass of NOTBEFORE/NOTAFTER time-based authorization |
-| [CVE-2026-149763](https://avd.aquasec.com/nvd/cve-2026-149763) | 🟡 **MEDIUM** | `sudo` | 1.9.16p2-3+deb13u7 | Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ... |
+| [CVE-2026-149763](https://avd.aquasec.com/nvd/cve-2026-149763) | 🟡 **MEDIUM** | `sudo` | 1.9.16p2-3+deb13u8 | Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ... |
 | [CVE-2026-85091](https://avd.aquasec.com/nvd/cve-2026-85091) | 🟠 **HIGH** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution |
 | [CVE-2026-27171](https://avd.aquasec.com/nvd/cve-2026-27171) | 🟡 **MEDIUM** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Denial of Service via infinite loop in CRC32 combine functions |
 
@@ -275,16 +275,15 @@
 | [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
 | [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
 | [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
-| [CVE-2026-144291](https://avd.aquasec.com/nvd/cve-2026-144291) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. Prior to 14.0.6, the ... |
-| [CVE-2026-144291](https://avd.aquasec.com/nvd/cve-2026-144291) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. Prior to 14.0.6, the ... |
-| [CVE-2026-144291](https://avd.aquasec.com/nvd/cve-2026-144291) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. Prior to 14.0.6, the ... |
-| [CVE-2026-144291](https://avd.aquasec.com/nvd/cve-2026-144291) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. Prior to 14.0.6, the ... |
-| [CVE-2026-144291](https://avd.aquasec.com/nvd/cve-2026-144291) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. Prior to 14.0.6, the ... |
 | [CVE-2026-111757](https://avd.aquasec.com/nvd/cve-2026-111757) | 🟡 **MEDIUM** | `hono` | 4.13.11 | hono: hono: Information disclosure via malformed percent-encoded paths in serveStatic |
 | [CVE-2026-126355](https://avd.aquasec.com/nvd/cve-2026-126355) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: hono: Cross-Site Request Forgery protection bypass via hyperlink auditing ping requests |
 | [CVE-2026-126356](https://avd.aquasec.com/nvd/cve-2026-126356) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: Hono: Form validation bypass via crafted Content-Type header |
 | [CVE-2026-126357](https://avd.aquasec.com/nvd/cve-2026-126357) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: Hono: Authorization bypass via improper path forwarding in mounted routes |
 | [CVE-2026-126358](https://avd.aquasec.com/nvd/cve-2026-126358) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: hono: Authorization bypass via wildcard middleware omission in RegExpRouter |
+| [CVE-2026-93750](https://avd.aquasec.com/nvd/cve-2026-93750) | 🟠 **HIGH** | `http-cache-semantics` | 4.3.0 | http-cache-semantics: http-cache-semantics: Information disclosure via improper Vary header wildcard validation |
+| [CVE-2026-93750](https://avd.aquasec.com/nvd/cve-2026-93750) | 🟠 **HIGH** | `http-cache-semantics` | 4.3.0 | http-cache-semantics: http-cache-semantics: Information disclosure via improper Vary header wildcard validation |
+| [CVE-2026-93750](https://avd.aquasec.com/nvd/cve-2026-93750) | 🟠 **HIGH** | `http-cache-semantics` | 4.3.0 | http-cache-semantics: http-cache-semantics: Information disclosure via improper Vary header wildcard validation |
+| [CVE-2026-93750](https://avd.aquasec.com/nvd/cve-2026-93750) | 🟠 **HIGH** | `http-cache-semantics` | 4.3.0 | http-cache-semantics: http-cache-semantics: Information disclosure via improper Vary header wildcard validation |
 | [CVE-2026-69192](https://avd.aquasec.com/nvd/cve-2026-69192) | 🟠 **HIGH** | `ip-address` | 10.3.1 | ip-address: ip-address: Inconsistent IP address parsing leads to Server-Side Request Forgery (SSRF) and trust-boundary bypass |
 | [CVE-2026-101910](https://avd.aquasec.com/nvd/cve-2026-101910) | 🟡 **MEDIUM** | `ip-address` | 10.5.1 | ip-address: ip-address: Security boundary bypass via unclassified NAT64 local-use address range |
 | [CVE-2026-101911](https://avd.aquasec.com/nvd/cve-2026-101911) | 🟡 **MEDIUM** | `ip-address` | 10.7.1 | ip-address: ip-address: Denial of Service via unbounded IPv6 address parsing |
@@ -328,6 +327,9 @@
 | [GHSA-8c8m-p3m8-cjg8](https://github.com/advisories/GHSA-8c8m-p3m8-cjg8) | 🟡 **MEDIUM** | `nodemailer` | 10.1.4 | Nodemailer: A nested comment ends early in addressparser, releasing the rest of the comment as a recipient |
 | [GHSA-g73g-hqqh-jr95](https://github.com/advisories/GHSA-g73g-hqqh-jr95) | 🟡 **MEDIUM** | `nodemailer` | 10.0.13 | Nodemailer: RFC 5322 comment inside an angle-bracket address is never stripped |
 | [GHSA-m943-m63m-w62w](https://github.com/advisories/GHSA-m943-m63m-w62w) | 🟡 **MEDIUM** | `nodemailer` | 10.1.4 | Nodemailer: A ";" inside a quoted string or comment ends an address group early in addressparser, turning display text into a recipient |
+| [CVE-2026-133245](https://avd.aquasec.com/nvd/cve-2026-133245) | 🟠 **HIGH** | `parse5` | 8.1.1 | parse5: parse5: Denial of Service via malformed Unicode surrogate input |
+| [CVE-2026-133245](https://avd.aquasec.com/nvd/cve-2026-133245) | 🟠 **HIGH** | `parse5` | 8.1.1 | parse5: parse5: Denial of Service via malformed Unicode surrogate input |
+| [CVE-2026-124078](https://avd.aquasec.com/nvd/cve-2026-124078) | 🟠 **HIGH** | `plist` | 5.0.1 | plist has uncontrolled recursion in its binary property-list parser |
 | [CVE-2026-104844](https://avd.aquasec.com/nvd/cve-2026-104844) | 🟡 **MEDIUM** | `postcss-selector-parser` | 7.1.6, 6.1.5 | postcss-selector-parser: postcss-selector-parser: Denial of Service via crafted CSS selectors |
 | [CVE-2026-104844](https://avd.aquasec.com/nvd/cve-2026-104844) | 🟡 **MEDIUM** | `postcss-selector-parser` | 7.1.6, 6.1.5 | postcss-selector-parser: postcss-selector-parser: Denial of Service via crafted CSS selectors |
 | [CVE-2026-110816](https://avd.aquasec.com/nvd/cve-2026-110816) | 🟡 **MEDIUM** | `qs` | 6.16.1 | qs: qs: Denial of Service via unhandled exception during array serialization |
