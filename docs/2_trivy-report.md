@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-22 14:47:43.134312534 +0000 UTC m=+7.760100584
+**Date:** 2026-12-23 14:39:15.614206583 +0000 UTC m=+7.628264006
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -219,6 +219,7 @@
 | [CVE-2026-83619](https://avd.aquasec.com/nvd/cve-2026-83619) | 🟠 **HIGH** | `@xmldom/xmldom` | 0.8.15 | @xmldom/xmldom: xmldom: Denial of Service via crafted XML input |
 | [CVE-2026-83610](https://avd.aquasec.com/nvd/cve-2026-83610) | 🟡 **MEDIUM** | `@xmldom/xmldom` | 0.8.15, 0.9.12 | xmldom: @xmldom/xmldom: xmldom: XML fragment injection via invalid EntityReference serialization |
 | [CVE-2026-83611](https://avd.aquasec.com/nvd/cve-2026-83611) | 🟡 **MEDIUM** | `@xmldom/xmldom` | 0.8.15, 0.9.12 | xmldom: xmldom: Malformed XML end tag parsing leads to content discard and security bypass |
+| [CVE-2026-139876](https://avd.aquasec.com/nvd/cve-2026-139876) | 🟠 **HIGH** | `axios` | 1.21.0 | Axios 1.7.6 before 1.21.0 contains a prototype pollution gadget in the ... |
 | [CVE-2026-111181](https://avd.aquasec.com/nvd/cve-2026-111181) | 🟠 **HIGH** | `body-parser` | 2.4.0, 1.20.9 | body-parser: body-parser: Denial of Service via unhandled decompression stream error |
 | [CVE-2026-102276](https://avd.aquasec.com/nvd/cve-2026-102276) | 🟠 **HIGH** | `brace-expansion` | 5.0.10, 3.0.7, 2.1.5, 1.1.19 | brace-expansion: brace-expansion: Denial of Service via stack exhaustion from crafted brace patterns |
 | [CVE-2026-102276](https://avd.aquasec.com/nvd/cve-2026-102276) | 🟠 **HIGH** | `brace-expansion` | 5.0.10, 3.0.7, 2.1.5, 1.1.19 | brace-expansion: brace-expansion: Denial of Service via stack exhaustion from crafted brace patterns |
@@ -244,6 +245,18 @@
 | [CVE-2026-141401](https://avd.aquasec.com/nvd/cve-2026-141401) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what is a CSS selector parser. From 3.0.0 until 8.1.0, application ... |
 | [CVE-2026-144292](https://avd.aquasec.com/nvd/cve-2026-144292) | 🟠 **HIGH** | `dompurify` | 3.5.0 | DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathM ... |
 | [CVE-2026-140391](https://avd.aquasec.com/nvd/cve-2026-140391) | 🟡 **MEDIUM** | `dompurify` | 3.4.18 | DOMPurify before 3.4.18 contains a SAFE_FOR_TEMPLATES bypass that allo ... |
+| [CVE-2026-145164](https://avd.aquasec.com/nvd/cve-2026-145164) | 🟠 **HIGH** | `domutils` | 4.1.0 | domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability ... |
+| [CVE-2026-145165](https://avd.aquasec.com/nvd/cve-2026-145165) | 🟠 **HIGH** | `domutils` | 4.1.0 | domutils 1.3.0 before 4.1.0 contains an inefficient algorithm in remov ... |
+| [CVE-2026-145158](https://avd.aquasec.com/nvd/cve-2026-145158) | 🟡 **MEDIUM** | `domutils` | 4.1.0 | domutils 1.5.0 before 4.1.0 contains a denial of service vulnerability ... |
+| [CVE-2026-145166](https://avd.aquasec.com/nvd/cve-2026-145166) | 🟡 **MEDIUM** | `domutils` | 4.1.0 | domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnera ... |
+| [CVE-2026-145167](https://avd.aquasec.com/nvd/cve-2026-145167) | 🟡 **MEDIUM** | `domutils` | 4.1.0 | domutils 1.1.0 before 4.1.0 contains an uncontrolled recursion vulnera ... |
+| [CVE-2026-145168](https://avd.aquasec.com/nvd/cve-2026-145168) | 🟡 **MEDIUM** | `domutils` | 4.1.0 | domutils 3.1.0 before 4.1.0 contains a quadratic-time denial of servic ... |
+| [CVE-2026-145164](https://avd.aquasec.com/nvd/cve-2026-145164) | 🟠 **HIGH** | `domutils` | 4.1.0 | domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability ... |
+| [CVE-2026-145165](https://avd.aquasec.com/nvd/cve-2026-145165) | 🟠 **HIGH** | `domutils` | 4.1.0 | domutils 1.3.0 before 4.1.0 contains an inefficient algorithm in remov ... |
+| [CVE-2026-145158](https://avd.aquasec.com/nvd/cve-2026-145158) | 🟡 **MEDIUM** | `domutils` | 4.1.0 | domutils 1.5.0 before 4.1.0 contains a denial of service vulnerability ... |
+| [CVE-2026-145166](https://avd.aquasec.com/nvd/cve-2026-145166) | 🟡 **MEDIUM** | `domutils` | 4.1.0 | domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnera ... |
+| [CVE-2026-145167](https://avd.aquasec.com/nvd/cve-2026-145167) | 🟡 **MEDIUM** | `domutils` | 4.1.0 | domutils 1.1.0 before 4.1.0 contains an uncontrolled recursion vulnera ... |
+| [CVE-2026-145168](https://avd.aquasec.com/nvd/cve-2026-145168) | 🟡 **MEDIUM** | `domutils` | 4.1.0 | domutils 3.1.0 before 4.1.0 contains a quadratic-time denial of servic ... |
 | [CVE-2026-102673](https://avd.aquasec.com/nvd/cve-2026-102673) | 🟠 **HIGH** | `electron` | 41.10.4, 42.5.2, 43.0.0 | electron: Electron: Sandbox bypass via popups opened from sandboxed iframes |
 | [CVE-2026-102674](https://avd.aquasec.com/nvd/cve-2026-102674) | 🟠 **HIGH** | `electron` | 41.10.6, 42.9.2, 43.4.1, 44.0.0-beta.5 | electron: Electron: Sandbox bypass via popup window creation |
 | [CVE-2026-102675](https://avd.aquasec.com/nvd/cve-2026-102675) | 🟠 **HIGH** | `electron` | 41.10.6, 42.9.2, 43.4.1, 44.0.0-beta.5 | electron: Electron: Cross-origin information disclosure via improper CORS enforcement in custom protocol handlers |
@@ -253,6 +266,7 @@
 | [CVE-2026-113798](https://avd.aquasec.com/nvd/cve-2026-113798) | 🟡 **MEDIUM** | `electron` | 45.0.0-alpha.13, 44.5.0, 43.7.6, 42.11.9 | electron: Electron: Unauthorized pointer lock permission grant via cross-origin iframes |
 | [CVE-2026-113800](https://avd.aquasec.com/nvd/cve-2026-113800) | 🟡 **MEDIUM** | `electron` | 45.0.0-alpha.5, 44.3.0, 43.7.0, 42.11.3 | electron: electron: Unauthorized device access via incorrect frame origin validation |
 | [CVE-2026-114121](https://avd.aquasec.com/nvd/cve-2026-114121) | 🟡 **MEDIUM** | `electron` | 42.11.3, 43.7.0, 44.3.0, 45.0.0-alpha.5 | electron: Electron: Unauthorized application launch via external protocol URL misattribution |
+| [CVE-2026-144776](https://avd.aquasec.com/nvd/cve-2026-144776) | 🟠 **HIGH** | `es-toolkit` | 1.53.1 | es-toolkit: es-toolkit: Code injection via crafted string template input |
 | [CVE-2026-75899](https://avd.aquasec.com/nvd/cve-2026-75899) | 🟠 **HIGH** | `fast-uri` | 2.4.5, 3.1.6, 4.1.3 | fast-uri: fast-uri: Server-Side Request Forgery via repeated hostname percent-decoding |
 | [CVE-2026-75931](https://avd.aquasec.com/nvd/cve-2026-75931) | 🟠 **HIGH** | `fast-uri` | 2.4.5, 3.1.6, 4.1.3 | fast-uri: fast-uri: Host confusion via skipped IDN canonicalization |
 | [CVE-2026-75975](https://avd.aquasec.com/nvd/cve-2026-75975) | 🟠 **HIGH** | `fast-uri` | 2.4.5, 3.1.6, 4.1.3 | fast-uri: fast-uri: Server-side request forgery via malformed IPv6 normalization |
@@ -332,6 +346,9 @@
 | [CVE-2026-124078](https://avd.aquasec.com/nvd/cve-2026-124078) | 🟠 **HIGH** | `plist` | 5.0.1 | plist has uncontrolled recursion in its binary property-list parser |
 | [CVE-2026-104844](https://avd.aquasec.com/nvd/cve-2026-104844) | 🟡 **MEDIUM** | `postcss-selector-parser` | 7.1.6, 6.1.5 | postcss-selector-parser: postcss-selector-parser: Denial of Service via crafted CSS selectors |
 | [CVE-2026-104844](https://avd.aquasec.com/nvd/cve-2026-104844) | 🟡 **MEDIUM** | `postcss-selector-parser` | 7.1.6, 6.1.5 | postcss-selector-parser: postcss-selector-parser: Denial of Service via crafted CSS selectors |
+| [CVE-2026-144684](https://avd.aquasec.com/nvd/cve-2026-144684) | 🟡 **MEDIUM** | `postcss-selector-parser` | 6.1.6, 7.1.8 | postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion |
+| [CVE-2026-144684](https://avd.aquasec.com/nvd/cve-2026-144684) | 🟡 **MEDIUM** | `postcss-selector-parser` | 6.1.6, 7.1.8 | postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion |
+| [CVE-2026-144684](https://avd.aquasec.com/nvd/cve-2026-144684) | 🟡 **MEDIUM** | `postcss-selector-parser` | 6.1.6, 7.1.8 | postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion |
 | [CVE-2026-110816](https://avd.aquasec.com/nvd/cve-2026-110816) | 🟡 **MEDIUM** | `qs` | 6.16.1 | qs: qs: Denial of Service via unhandled exception during array serialization |
 | [CVE-2026-116795](https://avd.aquasec.com/nvd/cve-2026-116795) | 🟠 **HIGH** | `re2js` | 2.8.7 | re2js: re2js: Denial of service via repeated regular expression matching with lookbehinds |
 | [CVE-2026-137201](https://avd.aquasec.com/nvd/cve-2026-137201) | 🟡 **MEDIUM** | `semver` | 5.7.3, 6.3.2, 7.8.6 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6. ... |
