@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-23 14:39:15.614206583 +0000 UTC m=+7.628264006
+**Date:** 2026-12-24 14:38:45.604296162 +0000 UTC m=+6.663086079
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -220,6 +220,7 @@
 | [CVE-2026-83610](https://avd.aquasec.com/nvd/cve-2026-83610) | 🟡 **MEDIUM** | `@xmldom/xmldom` | 0.8.15, 0.9.12 | xmldom: @xmldom/xmldom: xmldom: XML fragment injection via invalid EntityReference serialization |
 | [CVE-2026-83611](https://avd.aquasec.com/nvd/cve-2026-83611) | 🟡 **MEDIUM** | `@xmldom/xmldom` | 0.8.15, 0.9.12 | xmldom: xmldom: Malformed XML end tag parsing leads to content discard and security bypass |
 | [CVE-2026-139876](https://avd.aquasec.com/nvd/cve-2026-139876) | 🟠 **HIGH** | `axios` | 1.21.0 | Axios 1.7.6 before 1.21.0 contains a prototype pollution gadget in the ... |
+| [CVE-2026-144616](https://avd.aquasec.com/nvd/cve-2026-144616) | 🟡 **MEDIUM** | `axios` | 0.36.0, 1.22.0 | Axios before 0.36.0 and 1.x before 1.22.0 contains an allowAbsoluteUrl ... |
 | [CVE-2026-111181](https://avd.aquasec.com/nvd/cve-2026-111181) | 🟠 **HIGH** | `body-parser` | 2.4.0, 1.20.9 | body-parser: body-parser: Denial of Service via unhandled decompression stream error |
 | [CVE-2026-102276](https://avd.aquasec.com/nvd/cve-2026-102276) | 🟠 **HIGH** | `brace-expansion` | 5.0.10, 3.0.7, 2.1.5, 1.1.19 | brace-expansion: brace-expansion: Denial of Service via stack exhaustion from crafted brace patterns |
 | [CVE-2026-102276](https://avd.aquasec.com/nvd/cve-2026-102276) | 🟠 **HIGH** | `brace-expansion` | 5.0.10, 3.0.7, 2.1.5, 1.1.19 | brace-expansion: brace-expansion: Denial of Service via stack exhaustion from crafted brace patterns |
@@ -343,7 +344,6 @@
 | [GHSA-m943-m63m-w62w](https://github.com/advisories/GHSA-m943-m63m-w62w) | 🟡 **MEDIUM** | `nodemailer` | 10.1.4 | Nodemailer: A ";" inside a quoted string or comment ends an address group early in addressparser, turning display text into a recipient |
 | [CVE-2026-133245](https://avd.aquasec.com/nvd/cve-2026-133245) | 🟠 **HIGH** | `parse5` | 8.1.1 | parse5: parse5: Denial of Service via malformed Unicode surrogate input |
 | [CVE-2026-133245](https://avd.aquasec.com/nvd/cve-2026-133245) | 🟠 **HIGH** | `parse5` | 8.1.1 | parse5: parse5: Denial of Service via malformed Unicode surrogate input |
-| [CVE-2026-124078](https://avd.aquasec.com/nvd/cve-2026-124078) | 🟠 **HIGH** | `plist` | 5.0.1 | plist has uncontrolled recursion in its binary property-list parser |
 | [CVE-2026-104844](https://avd.aquasec.com/nvd/cve-2026-104844) | 🟡 **MEDIUM** | `postcss-selector-parser` | 7.1.6, 6.1.5 | postcss-selector-parser: postcss-selector-parser: Denial of Service via crafted CSS selectors |
 | [CVE-2026-104844](https://avd.aquasec.com/nvd/cve-2026-104844) | 🟡 **MEDIUM** | `postcss-selector-parser` | 7.1.6, 6.1.5 | postcss-selector-parser: postcss-selector-parser: Denial of Service via crafted CSS selectors |
 | [CVE-2026-144684](https://avd.aquasec.com/nvd/cve-2026-144684) | 🟡 **MEDIUM** | `postcss-selector-parser` | 6.1.6, 7.1.8 | postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion |
