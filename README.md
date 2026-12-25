@@ -36,7 +36,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 - [OpenClaw GitHub](https://github.com/openclaw/openclaw)
 
 # Trivy Scan Report
-**Date:** 2026-12-24 14:38:45.604296162 +0000 UTC m=+6.663086079
+**Date:** 2026-12-25 14:30:58.08777136 +0000 UTC m=+6.750831304
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -208,6 +208,8 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-150135](https://avd.aquasec.com/nvd/cve-2026-150135) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u8 | sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd |
 | [CVE-2026-96512](https://avd.aquasec.com/nvd/cve-2026-96512) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u5 | sudo: sudo: TZ environment variable allows bypass of NOTBEFORE/NOTAFTER time-based authorization |
 | [CVE-2026-149763](https://avd.aquasec.com/nvd/cve-2026-149763) | 🟡 **MEDIUM** | `sudo` | 1.9.16p2-3+deb13u8 | Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ... |
+| [CVE-2026-155025](https://avd.aquasec.com/nvd/cve-2026-155025) | 🟡 **MEDIUM** | `sudo` | 1.9.16p2-3+deb13u8 | Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in th ... |
+| [CVE-2026-155918](https://avd.aquasec.com/nvd/cve-2026-155918) | 🟡 **MEDIUM** | `sudo` | 1.9.16p2-3+deb13u8 | Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerabil ... |
 | [CVE-2026-85091](https://avd.aquasec.com/nvd/cve-2026-85091) | 🟠 **HIGH** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution |
 | [CVE-2026-27171](https://avd.aquasec.com/nvd/cve-2026-27171) | 🟡 **MEDIUM** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Denial of Service via infinite loop in CRC32 combine functions |
 
@@ -274,10 +276,10 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-102277](https://avd.aquasec.com/nvd/cve-2026-102277) | 🟡 **MEDIUM** | `brace-expansion` | 5.0.12, 3.0.9, 2.1.7, 1.1.21 | brace-expansion: brace-expansion: Denial of Service via crafted brace patterns |
 | [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199) | 🔴 **CRITICAL** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: cross-spawn: Command injection on Windows when spawning batch files |
 | [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199) | 🔴 **CRITICAL** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: cross-spawn: Command injection on Windows when spawning batch files |
-| [CVE-2026-137197](https://avd.aquasec.com/nvd/cve-2026-137197) | 🟠 **HIGH** | `cross-spawn` | 7.1.1, 6.0.8 | cross-spawn: Command injection on Windows when the command is not a plain program name or path |
-| [CVE-2026-137197](https://avd.aquasec.com/nvd/cve-2026-137197) | 🟠 **HIGH** | `cross-spawn` | 7.1.1, 6.0.8 | cross-spawn: Command injection on Windows when the command is not a plain program name or path |
-| [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Argument injection on Windows via backslashes before a double quote |
-| [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: Argument injection on Windows via backslashes before a double quote |
+| [CVE-2026-137197](https://avd.aquasec.com/nvd/cve-2026-137197) | 🟠 **HIGH** | `cross-spawn` | 7.1.1, 6.0.8 | cross-spawn: cross-spawn: arbitrary command execution via improper argument escaping on Windows |
+| [CVE-2026-137197](https://avd.aquasec.com/nvd/cve-2026-137197) | 🟠 **HIGH** | `cross-spawn` | 7.1.1, 6.0.8 | cross-spawn: cross-spawn: arbitrary command execution via improper argument escaping on Windows |
+| [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: cross-spawn: Command argument injection via improper backslash escaping |
+| [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198) | 🟠 **HIGH** | `cross-spawn` | 7.1.0, 6.0.7 | cross-spawn: cross-spawn: Command argument injection via improper backslash escaping |
 | [CVE-2026-141399](https://avd.aquasec.com/nvd/cve-2026-141399) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what is a CSS selector parser. From 3.0.0 until 8.1.0, application ... |
 | [CVE-2026-141400](https://avd.aquasec.com/nvd/cve-2026-141400) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what is a CSS selector parser. From 2.0.0 until 8.1.0, application ... |
 | [CVE-2026-141401](https://avd.aquasec.com/nvd/cve-2026-141401) | 🟡 **MEDIUM** | `css-what` | 8.1.0 | css-what is a CSS selector parser. From 3.0.0 until 8.1.0, application ... |
@@ -414,7 +416,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140246](https://avd.aquasec.com/nvd/cve-2026-140246) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140247](https://avd.aquasec.com/nvd/cve-2026-140247) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
-| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Unauthorized file access via improper chained symlink validation |
 | [CVE-2026-73566](https://avd.aquasec.com/nvd/cve-2026-73566) | 🟠 **HIGH** | `tar` | 7.5.21 | tar: node-tar: Denial of Service via crafted long-path tar archive |
 | [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
@@ -434,7 +436,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140246](https://avd.aquasec.com/nvd/cve-2026-140246) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140247](https://avd.aquasec.com/nvd/cve-2026-140247) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
-| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Unauthorized file access via improper chained symlink validation |
 | [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
@@ -493,9 +495,9 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
 | [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
 | [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
-| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
-| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
-| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Unauthorized file access via improper chained symlink validation |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Unauthorized file access via improper chained symlink validation |
+| [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Unauthorized file access via improper chained symlink validation |
 | [CVE-2026-140251](https://avd.aquasec.com/nvd/cve-2026-140251) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
 | [CVE-2026-140251](https://avd.aquasec.com/nvd/cve-2026-140251) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
 | [CVE-2026-140251](https://avd.aquasec.com/nvd/cve-2026-140251) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ... |
