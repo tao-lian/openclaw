@@ -36,7 +36,7 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 - [OpenClaw GitHub](https://github.com/openclaw/openclaw)
 
 # Trivy Scan Report
-**Date:** 2026-12-29 15:37:03.398279925 +0000 UTC m=+5.584746450
+**Date:** 2026-12-30 14:52:51.669779553 +0000 UTC m=+7.168110324
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -206,10 +206,10 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | 🟡 **MEDIUM** | `openssl-provider-legacy` | 3.5.10-1~deb13u1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
 | [CVE-2026-150246](https://avd.aquasec.com/nvd/cve-2026-150246) | 🟠 **HIGH** | `passwd` | 1:4.17.5-0+deb13u1 | shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root |
 | [CVE-2026-150135](https://avd.aquasec.com/nvd/cve-2026-150135) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u8 | sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd |
+| [CVE-2026-155025](https://avd.aquasec.com/nvd/cve-2026-155025) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u8 | sudo: sudo: Denial of Service via command intercept handshake bypass |
+| [CVE-2026-155918](https://avd.aquasec.com/nvd/cve-2026-155918) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u8 | sudo: sudo: Privilege escalation via SSSD query failure handling |
 | [CVE-2026-96512](https://avd.aquasec.com/nvd/cve-2026-96512) | 🟠 **HIGH** | `sudo` | 1.9.16p2-3+deb13u5 | sudo: sudo: TZ environment variable allows bypass of NOTBEFORE/NOTAFTER time-based authorization |
 | [CVE-2026-149763](https://avd.aquasec.com/nvd/cve-2026-149763) | 🟡 **MEDIUM** | `sudo` | 1.9.16p2-3+deb13u8 | Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ... |
-| [CVE-2026-155025](https://avd.aquasec.com/nvd/cve-2026-155025) | 🟡 **MEDIUM** | `sudo` | 1.9.16p2-3+deb13u8 | Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in th ... |
-| [CVE-2026-155918](https://avd.aquasec.com/nvd/cve-2026-155918) | 🟡 **MEDIUM** | `sudo` | 1.9.16p2-3+deb13u8 | Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerabil ... |
 | [CVE-2026-85091](https://avd.aquasec.com/nvd/cve-2026-85091) | 🟠 **HIGH** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution |
 | [CVE-2026-27171](https://avd.aquasec.com/nvd/cve-2026-27171) | 🟡 **MEDIUM** | `zlib1g` | 1:1.3.dfsg+really1.3.1-1+deb13u1 | zlib: zlib: Denial of Service via infinite loop in CRC32 combine functions |
 
@@ -419,6 +419,13 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Unauthorized file access via improper chained symlink validation |
 | [CVE-2026-73566](https://avd.aquasec.com/nvd/cve-2026-73566) | 🟠 **HIGH** | `tar` | 7.5.21 | tar: node-tar: Denial of Service via crafted long-path tar archive |
 | [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-161993](https://avd.aquasec.com/nvd/cve-2026-161993) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 4.4.1 ... |
+| [CVE-2026-162093](https://avd.aquasec.com/nvd/cve-2026-162093) | 🟡 **MEDIUM** | `tar` | 8.1.4 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-162097](https://avd.aquasec.com/nvd/cve-2026-162097) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162099](https://avd.aquasec.com/nvd/cve-2026-162099) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140119](https://avd.aquasec.com/nvd/cve-2026-140119) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140229](https://avd.aquasec.com/nvd/cve-2026-140229) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression |
@@ -438,6 +445,13 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140249](https://avd.aquasec.com/nvd/cve-2026-140249) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ... |
 | [CVE-2026-140250](https://avd.aquasec.com/nvd/cve-2026-140250) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Unauthorized file access via improper chained symlink validation |
 | [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-161993](https://avd.aquasec.com/nvd/cve-2026-161993) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 4.4.1 ... |
+| [CVE-2026-162093](https://avd.aquasec.com/nvd/cve-2026-162093) | 🟡 **MEDIUM** | `tar` | 8.1.4 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-162097](https://avd.aquasec.com/nvd/cve-2026-162097) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162099](https://avd.aquasec.com/nvd/cve-2026-162099) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
@@ -507,6 +521,27 @@ docker run -it --rm -v ./data:/home/node -p 18789:18789 ghcr.io/tao-lian/opencla
 | [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
 | [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
 | [CVE-2026-140237](https://avd.aquasec.com/nvd/cve-2026-140237) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-161993](https://avd.aquasec.com/nvd/cve-2026-161993) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 4.4.1 ... |
+| [CVE-2026-161993](https://avd.aquasec.com/nvd/cve-2026-161993) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 4.4.1 ... |
+| [CVE-2026-161993](https://avd.aquasec.com/nvd/cve-2026-161993) | 🟡 **MEDIUM** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. From 4.4.1 ... |
+| [CVE-2026-162093](https://avd.aquasec.com/nvd/cve-2026-162093) | 🟡 **MEDIUM** | `tar` | 8.1.4 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-162093](https://avd.aquasec.com/nvd/cve-2026-162093) | 🟡 **MEDIUM** | `tar` | 8.1.4 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-162093](https://avd.aquasec.com/nvd/cve-2026-162093) | 🟡 **MEDIUM** | `tar` | 8.1.4 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ... |
+| [CVE-2026-162097](https://avd.aquasec.com/nvd/cve-2026-162097) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162097](https://avd.aquasec.com/nvd/cve-2026-162097) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162097](https://avd.aquasec.com/nvd/cve-2026-162097) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162099](https://avd.aquasec.com/nvd/cve-2026-162099) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162099](https://avd.aquasec.com/nvd/cve-2026-162099) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162099](https://avd.aquasec.com/nvd/cve-2026-162099) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-109383](https://avd.aquasec.com/nvd/cve-2026-109383) | 🟠 **HIGH** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Certificate validation bypass via dropped TLS options in Agent |
 | [CVE-2026-109869](https://avd.aquasec.com/nvd/cve-2026-109869) | 🟠 **HIGH** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Denial of Service via unhandled stream error on excessive content encodings |
 | [CVE-2026-19534](https://avd.aquasec.com/nvd/cve-2026-19534) | 🟠 **HIGH** | `undici` | 6.28.1, 7.29.1, 8.10.2 | undici: undici: Denial of Service via unrequested WebSocket subprotocol |
