@@ -1,5 +1,5 @@
 # Trivy Scan Report
-**Date:** 2026-12-30 14:52:51.669779553 +0000 UTC m=+7.168110324
+**Date:** 2026-12-31 15:03:23.193685929 +0000 UTC m=+6.994710268
 
 
 ## Target: `ghcr.io/tao-lian/openclaw:latest (debian 13.7)`
@@ -292,6 +292,10 @@
 | [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
 | [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
 | [CVE-2026-137196](https://avd.aquasec.com/nvd/cve-2026-137196) | 🟡 **MEDIUM** | `glob` | 14.0.6 | Glob matches files using patterns the shell uses. From 13.0.5 until 14 ... |
+| [CVE-2026-162270](https://avd.aquasec.com/nvd/cve-2026-162270) | 🟡 **MEDIUM** | `glob` | 15.0.5 | glob: glob: Incorrect directory enumeration via unescaped special characters in directory names |
+| [CVE-2026-162270](https://avd.aquasec.com/nvd/cve-2026-162270) | 🟡 **MEDIUM** | `glob` | 15.0.5 | glob: glob: Incorrect directory enumeration via unescaped special characters in directory names |
+| [CVE-2026-162270](https://avd.aquasec.com/nvd/cve-2026-162270) | 🟡 **MEDIUM** | `glob` | 15.0.5 | glob: glob: Incorrect directory enumeration via unescaped special characters in directory names |
+| [CVE-2026-162270](https://avd.aquasec.com/nvd/cve-2026-162270) | 🟡 **MEDIUM** | `glob` | 15.0.5 | glob: glob: Incorrect directory enumeration via unescaped special characters in directory names |
 | [CVE-2026-111757](https://avd.aquasec.com/nvd/cve-2026-111757) | 🟡 **MEDIUM** | `hono` | 4.13.11 | hono: hono: Information disclosure via malformed percent-encoded paths in serveStatic |
 | [CVE-2026-126355](https://avd.aquasec.com/nvd/cve-2026-126355) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: hono: Cross-Site Request Forgery protection bypass via hyperlink auditing ping requests |
 | [CVE-2026-126356](https://avd.aquasec.com/nvd/cve-2026-126356) | 🟡 **MEDIUM** | `hono` | 4.13.16 | hono: Hono: Form validation bypass via crafted Content-Type header |
@@ -321,7 +325,9 @@
 | [CVE-2026-111997](https://avd.aquasec.com/nvd/cve-2026-111997) | 🟡 **MEDIUM** | `ip-address` | 10.7.4 | ip-address: ip-address: Denial of Service via excessive percent characters in IPv6 address input |
 | [CVE-2026-111997](https://avd.aquasec.com/nvd/cve-2026-111997) | 🟡 **MEDIUM** | `ip-address` | 10.7.4 | ip-address: ip-address: Denial of Service via excessive percent characters in IPv6 address input |
 | [CVE-2026-118772](https://avd.aquasec.com/nvd/cve-2026-118772) | 🟠 **HIGH** | `joi` | 17.13.9, 18.3.1 | joi: joi: Denial of Service via inefficient regular expression in email validation |
+| [CVE-2026-162278](https://avd.aquasec.com/nvd/cve-2026-162278) | 🟠 **HIGH** | `js-yaml` | 3.15.3, 4.3.3 | js-yaml is a JavaScript YAML parser and dumper. From 3.0.0 until 3.15. ... |
 | [CVE-2026-84375](https://avd.aquasec.com/nvd/cve-2026-84375) | 🟠 **HIGH** | `js-yaml` | 4.3.2, 3.15.2 | js-yaml: js-yaml: Denial of Service vulnerability in YAML parsing |
+| [CVE-2026-162278](https://avd.aquasec.com/nvd/cve-2026-162278) | 🟠 **HIGH** | `js-yaml` | 3.15.3, 4.3.3 | js-yaml is a JavaScript YAML parser and dumper. From 3.0.0 until 3.15. ... |
 | [CVE-2026-111758](https://avd.aquasec.com/nvd/cve-2026-111758) | 🟠 **HIGH** | `markdown-it` | 14.3.3, 15.0.3 | markdown-it: markdown-it: Denial of Service via unclosed link reference definitions |
 | [CVE-2026-118764](https://avd.aquasec.com/nvd/cve-2026-118764) | 🟡 **MEDIUM** | `minimatch` | 11.0.1 | minimatch: minimatch: Denial of Service via crafted glob pattern expansion |
 | [CVE-2026-140006](https://avd.aquasec.com/nvd/cve-2026-140006) | 🟡 **MEDIUM** | `minimatch` | 11.0.8 | minimatch is a minimal matching utility for converting glob expression ... |
@@ -387,8 +393,8 @@
 | [CVE-2026-162097](https://avd.aquasec.com/nvd/cve-2026-162097) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-162099](https://avd.aquasec.com/nvd/cve-2026-162099) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | tar: node-tar: Arbitrary file overwrite via improper PAX header handling |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | tar: node-tar: Unintended file extraction via malformed archive header parsing |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140119](https://avd.aquasec.com/nvd/cve-2026-140119) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140229](https://avd.aquasec.com/nvd/cve-2026-140229) | 🟠 **HIGH** | `tar` | 8.0.0 | tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression |
@@ -413,8 +419,8 @@
 | [CVE-2026-162097](https://avd.aquasec.com/nvd/cve-2026-162097) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-162099](https://avd.aquasec.com/nvd/cve-2026-162099) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | tar: node-tar: Arbitrary file overwrite via improper PAX header handling |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | tar: node-tar: Unintended file extraction via malformed archive header parsing |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-140118](https://avd.aquasec.com/nvd/cve-2026-140118) | 🟠 **HIGH** | `tar` | 8.0.0 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
@@ -499,12 +505,12 @@
 | [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
 | [CVE-2026-162100](https://avd.aquasec.com/nvd/cve-2026-162100) | 🟡 **MEDIUM** | `tar` | 8.0.5 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
-| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | node-tar is a tar archive manipulation library for Node.js. Prior to 8 ... |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | tar: node-tar: Arbitrary file overwrite via improper PAX header handling |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | tar: node-tar: Arbitrary file overwrite via improper PAX header handling |
+| [CVE-2026-162101](https://avd.aquasec.com/nvd/cve-2026-162101) | 🟡 **MEDIUM** | `tar` | 8.0.4 | tar: node-tar: Arbitrary file overwrite via improper PAX header handling |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | tar: node-tar: Unintended file extraction via malformed archive header parsing |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | tar: node-tar: Unintended file extraction via malformed archive header parsing |
+| [CVE-2026-162102](https://avd.aquasec.com/nvd/cve-2026-162102) | 🟡 **MEDIUM** | `tar` | 8.0.3 | tar: node-tar: Unintended file extraction via malformed archive header parsing |
 | [CVE-2026-109383](https://avd.aquasec.com/nvd/cve-2026-109383) | 🟠 **HIGH** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Certificate validation bypass via dropped TLS options in Agent |
 | [CVE-2026-109869](https://avd.aquasec.com/nvd/cve-2026-109869) | 🟠 **HIGH** | `undici` | 6.29.1, 7.30.1, 8.12.2 | undici: undici: Denial of Service via unhandled stream error on excessive content encodings |
 | [CVE-2026-19534](https://avd.aquasec.com/nvd/cve-2026-19534) | 🟠 **HIGH** | `undici` | 6.28.1, 7.29.1, 8.10.2 | undici: undici: Denial of Service via unrequested WebSocket subprotocol |
@@ -565,6 +571,10 @@
 | [CVE-2026-112947](https://avd.aquasec.com/nvd/cve-2026-112947) | 🟡 **MEDIUM** | `vite` | 8.3.3, 8.2.4 | vite: vite: Information disclosure via crafted WebAssembly query parameter |
 | [CVE-2026-112947](https://avd.aquasec.com/nvd/cve-2026-112947) | 🟡 **MEDIUM** | `vite` | 8.3.3, 8.2.4 | vite: vite: Information disclosure via crafted WebAssembly query parameter |
 | [CVE-2026-140009](https://avd.aquasec.com/nvd/cve-2026-140009) | 🟠 **HIGH** | `ws` | 5.2.8, 6.2.7, 7.5.14, 8.23.0 | ws: ws: Denial of Service via unbounded Pong response buffering |
+| [CVE-2026-162250](https://avd.aquasec.com/nvd/cve-2026-162250) | 🟠 **HIGH** | `ws` | 5.2.10, 6.2.9, 7.5.16, 8.23.4 | ws is an open source WebSocket client and server for Node.js. From 2.0 ... |
+| [CVE-2026-162251](https://avd.aquasec.com/nvd/cve-2026-162251) | 🟠 **HIGH** | `ws` | 5.2.10, 6.2.9, 7.5.16, 8.23.4 | ws is an open source WebSocket client and server for Node.js. From 2.0 ... |
+| [CVE-2026-162252](https://avd.aquasec.com/nvd/cve-2026-162252) | 🟠 **HIGH** | `ws` | 5.2.9, 6.2.8, 7.5.15, 8.23.2 | ws is an open source WebSocket client and server for Node.js. From 5.0 ... |
+| [CVE-2026-162253](https://avd.aquasec.com/nvd/cve-2026-162253) | 🟠 **HIGH** | `ws` | 5.2.9, 6.2.8, 7.5.15, 8.23.2 | ws is an open source WebSocket client and server for Node.js. Prior to ... |
 
 
 
